@@ -9,7 +9,9 @@ npm ci
 npm run dev
 ```
 
-Vite serves the homepage at `/` and the interior pages at `/about.html`, `/services.html`, `/courses.html`, `/colleges.html` and `/contact.html`.
+The reusable calculator logic is maintained as separate workspace packages under `packages/`. The `@kalam/cutoff-calculator` package powers the department cutoff page and can also be used independently.
+
+Vite serves the homepage at `/` and the interior pages at `/about.html`, `/services.html`, `/courses.html`, `/colleges.html`, `/contact.html`, and `/cutoff-calculator.html`.
 
 ## Build for hosting
 
@@ -18,6 +20,8 @@ npm run build
 npm run preview
 ```
 
+Run `npm test` to execute calculator package tests. To build or test the cutoff package by itself, use `npm run build --workspace @kalam/cutoff-calculator` or `npm test --workspace @kalam/cutoff-calculator`.
+
 The production site is written to `dist/`. Deploy the contents of that directory to a host that serves static HTML, CSS, JavaScript and files from `public/`.
 
 ## Site features
@@ -25,6 +29,7 @@ The production site is written to `dist/`. Deploy the contents of that directory
 - Shared responsive navigation and footer for interior pages.
 - English and Tamil page content, with the language preference remembered in the browser.
 - Search filter for the featured college list.
+- Department-specific cutoff and weighted admission score tools for Engineering, NEET, Agriculture, Arts & Science, Nursing / Allied Health, Polytechnic, and Law.
 - Contact form that prepares an enquiry in WhatsApp. It does not submit data to a website backend.
 - The home page's existing content and visual layout are preserved; only navigation, contact destinations and the supplied Instagram URL were connected.
 

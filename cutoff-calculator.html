@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cutoff Calculator | Dr. Kalam Educational Consultancy</title>
+  <meta name="description" content="Calculate Tamil Nadu engineering cutoff and explore configurable admission score tools for NEET, agriculture, arts and science, nursing, polytechnic, and law.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Department Cutoff Calculator | Dr. Kalam Educational Consultancy">
+  <meta property="og:description" content="Calculate your TNEA engineering cutoff or a configurable subject-weighted score for other admission streams.">
+  <meta property="og:image" content="/images/kalam-emblem.jpg">
+  <link rel="icon" type="image/jpeg" href="/images/kalam-emblem.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { blue: '#1a6ef4', hover: '#1357c9' },
+            background: '#f8faf5',
+            'surface-container-low': '#eff4ff',
+            'on-surface': '#0d1c2e',
+            'on-surface-variant': '#534434',
+            primary: '#548b00'
+          },
+          fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="min-h-screen bg-[#f8faf5] font-sans text-[#252a30]">
+  <header class="sticky top-0 z-20 border-b border-gray-100 bg-white shadow-sm">
+    <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6">
+      <a href="/index.html" class="flex items-center" aria-label="Dr. Kalam home">
+        <img src="/kalam-logo.jpg" alt="Dr. Kalam Educational and Employment Consultancy" class="h-14 w-auto object-contain sm:h-16">
+      </a>
+      <nav class="hidden items-center gap-6 text-sm font-medium md:flex" aria-label="Main navigation">
+        <a href="/index.html" class="text-gray-700 hover:text-brand-blue">Home</a>
+        <a href="/courses.html" class="text-gray-700 hover:text-brand-blue">Courses</a>
+        <a href="/colleges.html" class="text-gray-700 hover:text-brand-blue">Colleges</a>
+        <a href="/cutoff-calculator.html" aria-current="page" class="font-semibold text-[#548b00]">Cutoff Calculator</a>
+        <a href="/contact.html" class="text-gray-700 hover:text-brand-blue">Contact Us</a>
+      </nav>
+      <button id="menu-toggle" type="button" class="rounded-lg border border-gray-200 px-3 py-2 text-sm font-semibold md:hidden" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+    <nav id="mobile-menu" class="hidden space-y-1 border-t border-gray-100 bg-white px-4 py-3 md:hidden" aria-label="Mobile navigation">
+      <a href="/index.html" class="block rounded-lg px-3 py-2 text-sm">Home</a>
+      <a href="/courses.html" class="block rounded-lg px-3 py-2 text-sm">Courses</a>
+      <a href="/colleges.html" class="block rounded-lg px-3 py-2 text-sm">Colleges</a>
+      <a href="/cutoff-calculator.html" class="block rounded-lg bg-green-50 px-3 py-2 text-sm font-semibold text-[#548b00]">Cutoff Calculator</a>
+      <a href="/contact.html" class="block rounded-lg px-3 py-2 text-sm">Contact Us</a>
+    </nav>
+  </header>
+
+  <main class="min-h-[calc(100vh-160px)] px-4 py-8 sm:px-6 sm:py-12">
+    <div id="cutoff-calculator-root"></div>
+  </main>
+
+  <footer class="border-t border-gray-200 bg-white px-4 py-6 text-center text-xs text-gray-500">
+    <p>&copy; 2026 Dr. Kalam Educational Consultancy, Aranthangi. Verify admission rules with the official institution or authority.</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuToggle?.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!expanded));
+      mobileMenu?.classList.toggle('hidden', expanded);
+    });
+  </script>
+  <script type="module" src="/src/cutoff-calculator-mount.tsx"></script>
+</body>
+</html>

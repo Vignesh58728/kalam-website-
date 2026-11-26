@@ -3,13 +3,19 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
+    "predev": "npm run build --workspace @kalam/cutoff-calculator",
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "npm run build --workspace @kalam/cutoff-calculator && tsc -b && vite build",
+    "test": "npm test --workspace @kalam/cgpa-calculator && npm test --workspace @kalam/cutoff-calculator",
     "lint": "oxlint",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@kalam/cutoff-calculator": "1.0.0",
     "ogl": "^1.0.11",
     "react": "^19.2.8",
     "react-dom": "^19.2.8"

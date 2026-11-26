@@ -18,6 +18,7 @@ export default defineConfig({
         courses: resolve(root, 'courses.html'),
         colleges: resolve(root, 'colleges.html'),
         contact: resolve(root, 'contact.html'),
+        cutoff: resolve(root, 'cutoff-calculator.html'),
       },
     },
   },

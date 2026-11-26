@@ -1,0 +1,31 @@
+{
+  "name": "@kalam/cgpa-calculator",
+  "version": "1.0.0",
+  "description": "Zero-dependency GPA, CGPA, and percentage conversion package tailored for Tamil Nadu / Anna University and 10-point / 4-point grading systems.",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test tests/cgpa.test.ts"
+  },
+  "keywords": [
+    "cgpa",
+    "gpa",
+    "anna-university",
+    "percentage",
+    "education"
+  ],
+  "license": "MIT"
+}

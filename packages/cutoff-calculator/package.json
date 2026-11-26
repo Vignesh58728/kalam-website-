@@ -1,0 +1,22 @@
+{
+  "name": "@kalam/cutoff-calculator",
+  "version": "1.0.0",
+  "description": "Configurable zero-dependency academic cutoff and weighted admission score calculations.",
+  "type": "module",
+  "sideEffects": false,
+  "files": ["dist", "README.md"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test tests/cutoff.test.ts"
+  },
+  "keywords": ["cutoff", "admission", "tnea", "neet", "marks"],
+  "license": "MIT"
+}

@@ -98,6 +98,82 @@
       object-fit: cover;
       object-position: center top;
     }
+
+    .courses-hero {
+      background:
+        radial-gradient(circle at 88% 18%, rgba(26, 110, 244, 0.12), transparent 24%),
+        radial-gradient(circle at 8% 100%, rgba(245, 158, 11, 0.10), transparent 26%),
+        linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+    }
+
+    .course-category-card {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid #e8edf5;
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 10px 35px rgba(16, 24, 40, 0.055);
+      transition: box-shadow 200ms ease, transform 200ms ease;
+    }
+
+    .course-category-card:hover {
+      box-shadow: 0 16px 42px rgba(16, 24, 40, 0.085);
+    }
+
+    .course-category-card h2 {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      border-left: 4px solid #1a6ef4;
+      padding-left: 14px;
+      line-height: 1.25;
+    }
+
+    .course-item {
+      min-height: 44px;
+      border: 1px solid #edf1f6;
+      border-radius: 12px;
+      background: #f8fafc;
+      padding: 10px 12px;
+      cursor: default;
+      transition: border-color 160ms ease, background 160ms ease, color 160ms ease, transform 160ms ease;
+    }
+
+    .course-item:hover {
+      border-color: #b9d1ff;
+      background: #eff5ff;
+      color: #1a6ef4;
+      transform: translateY(-1px);
+    }
+
+    .course-search:focus {
+      border-color: #1a6ef4;
+      box-shadow: 0 0 0 4px rgba(26, 110, 244, 0.10);
+      outline: none;
+    }
+
+    .course-filter.active {
+      background: #1a6ef4;
+      border-color: #1a6ef4;
+      color: #ffffff;
+      box-shadow: 0 8px 18px rgba(26, 110, 244, 0.18);
+    }
+
+    @media (max-width: 639px) {
+      .course-category-card {
+        border-radius: 16px;
+        padding: 16px;
+      }
+
+      .course-category-card h2 {
+        min-height: 38px;
+        font-size: 17px;
+      }
+
+      .course-item {
+        min-height: 42px;
+        font-size: 13px;
+      }
+    }
   </style>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">
@@ -292,12 +368,51 @@
     <img src="/images/kalam-emblem-circle.png" alt="" class="w-[180px] sm:w-[220px] md:w-[260px] h-auto object-contain opacity-10 mix-blend-multiply" />
   </div>
 
+  <section class="courses-hero w-full border-b border-[#edf1f7] px-4 sm:px-6 lg:px-10 relative z-10">
+    <div class="max-w-7xl 2xl:max-w-[1400px] mx-auto py-10 sm:py-12 lg:py-14">
+      <div class="flex flex-col gap-6">
+        <div>
+          <p class="mb-2 text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-brand-blue">Course Guides &amp; Resources</p>
+          <h1 class="max-w-3xl text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-neutral-heading">
+            Find the right course for your future
+          </h1>
+          <p class="mt-3 max-w-2xl text-sm sm:text-base leading-7 text-neutral-body">
+            Explore popular undergraduate, postgraduate, medical, diploma and professional programmes with trusted admission guidance.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-[#e7edf6] bg-white p-3 shadow-[0_12px_35px_rgba(16,24,40,0.07)]">
+          <label for="course-search" class="sr-only">Search courses</label>
+          <div class="flex flex-col gap-3 sm:flex-row">
+            <div class="relative flex-1">
+              <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-[20px] text-[#94a3b8]" aria-hidden="true">search</span>
+              <input id="course-search" type="search" placeholder="Search a course, for example MBBS or MBA" class="course-search h-12 w-full rounded-xl border border-[#dfe6ef] bg-[#f8fafc] pl-11 pr-4 text-sm text-neutral-heading" autocomplete="off">
+            </div>
+            <button type="button" id="course-search-clear" class="h-12 rounded-xl border border-[#dfe6ef] px-5 text-sm font-bold text-neutral-heading hover:border-brand-blue hover:text-brand-blue transition-colors">
+              Clear
+            </button>
+          </div>
+        </div>
+
+        <div id="course-filter-tabs" class="flex gap-2 overflow-x-auto pb-1" aria-label="Filter course categories">
+          <button type="button" data-course-filter="all" class="course-filter active shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">All Courses</button>
+          <button type="button" data-course-filter="engineering" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">Engineering</button>
+          <button type="button" data-course-filter="medical" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">Medical &amp; Health</button>
+          <button type="button" data-course-filter="arts" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">Arts &amp; Science</button>
+          <button type="button" data-course-filter="management" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">Management</button>
+          <button type="button" data-course-filter="diploma" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">Diploma &amp; Law</button>
+          <button type="button" data-course-filter="agriculture" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">Agriculture &amp; Sports</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Courses Section -->
-  <section class="w-full py-10 lg:py-14 px-4 sm:px-6 lg:px-10 xl:px-12 max-w-7xl 2xl:max-w-[1400px] mx-auto relative z-10">
+  <section class="w-full py-8 lg:py-12 px-4 sm:px-6 lg:px-10 xl:px-12 max-w-7xl 2xl:max-w-[1400px] mx-auto relative z-10">
     <div id="courses-grid" class="w-full space-y-12">
 
       <!-- 1. BE (BACHELOR OF ENGINEERING 4 YEARS) -->
-      <div class="category-section border-b border-gray-100 pb-12">
+      <div class="category-section course-category-card pb-12" data-category="engineering">
         <div class="mb-6">
           <h2 class="text-xl sm:text-2xl font-black text-gray-900 tracking-wide uppercase">
             BE (BACHELOR OF ENGINEERING 4 YEARS)
@@ -561,7 +676,7 @@
       </section>
 
       <!-- 2. ME (MASTER OF ENGINEERING) -->
-      <div class="category-section border-b border-gray-100 pb-12">
+      <div class="category-section course-category-card pb-12" data-category="engineering">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 items-center">
           
           <!-- Left: ME Student Image -->
@@ -687,7 +802,7 @@
       </div>
 
       <!-- 3. ARTS & SCIENCE COURSES -->
-      <div class="category-section border-b border-gray-100 pb-12">
+      <div class="category-section course-category-card pb-12" data-category="arts">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 items-center">
           
           <!-- Left: Arts & Science Courses with Heading -->
@@ -759,7 +874,7 @@
       </div>
 
       <!-- 4. MEDICAL & AYUSH MEDICINE & SURGERY -->
-      <div class="category-section border-b border-gray-100 pb-12">
+      <div class="category-section course-category-card pb-12" data-category="medical">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 items-center">
           
           <!-- Left: Medical Student Doctor Image -->
@@ -832,7 +947,7 @@
       </div>
 
       <!-- 5. NURSING & PHARMACY -->
-      <div class="category-section border-b border-gray-100 pb-12">
+      <div class="category-section course-category-card pb-12" data-category="medical">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 items-center">
           
           <!-- Left: Nursing & Pharmacy Courses with Heading -->
@@ -909,7 +1024,7 @@
       </div>
 
       <!-- 6. ALLIED HEALTH SCIENCE AND RESEARCH (4 YEARS) -->
-      <div class="category-section border-b border-gray-100 pb-12">
+      <div class="category-section course-category-card pb-12" data-category="medical">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 items-center">
           
           <!-- Left: Allied Health Student Image -->
@@ -1000,7 +1115,7 @@
       </div>
 
       <!-- 7. PHYSIOTHERAPY & OCCUPATIONAL THERAPY -->
-      <div class="category-section border-b border-gray-100 pb-12">
+      <div class="category-section course-category-card pb-12" data-category="medical">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 items-center">
           
           <!-- Left: Physiotherapy Courses with Heading -->
@@ -1044,7 +1159,7 @@
       </div>
 
       <!-- 8. MANAGEMENT STUDIES -->
-      <div class="category-section border-b border-gray-100 pb-12">
+      <div class="category-section course-category-card pb-12" data-category="management">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 items-center">
           
           <!-- Left: Management Studies Image -->
@@ -1084,7 +1199,7 @@
       </div>
 
       <!-- 9. DIPLOMA COURSES & SANITARY HEALTH INSPECTOR -->
-      <div class="category-section border-b border-gray-100 pb-12">
+      <div class="category-section course-category-card pb-12" data-category="diploma">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 items-center">
           
           <!-- Left: Diploma Courses with Heading -->
@@ -1160,7 +1275,7 @@
       </div>
 
       <!-- 10. LAW COURSES -->
-      <div class="category-section border-b border-gray-100 pb-12">
+      <div class="category-section course-category-card pb-12" data-category="diploma">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 items-center">
           
           <!-- Left: Law Student Image -->
@@ -1200,7 +1315,7 @@
       </div>
 
       <!-- 11. AGRICULTURE, EDUCATION & SPORTS -->
-      <div class="category-section pb-6">
+      <div class="category-section course-category-card pb-6" data-category="agriculture">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 items-center">
           
           <!-- Left: Agriculture, Education & Sports Courses with Heading -->
@@ -1398,6 +1513,52 @@
         }
       });
     }
+  })();
+
+  (() => {
+    const searchInput = document.getElementById('course-search');
+    const clearButton = document.getElementById('course-search-clear');
+    const filterButtons = Array.from(document.querySelectorAll('[data-course-filter]'));
+    const categories = Array.from(document.querySelectorAll('.category-section'));
+    let activeFilter = 'all';
+
+    const applyCourseFilters = () => {
+      const query = (searchInput?.value || '').trim().toLowerCase();
+
+      categories.forEach(category => {
+        const matchesCategory = activeFilter === 'all' || category.dataset.category === activeFilter;
+        const courseItems = Array.from(category.querySelectorAll('.course-item'));
+        let visibleCourses = 0;
+
+        courseItems.forEach(item => {
+          const matchesSearch = !query || item.textContent.toLowerCase().includes(query);
+          item.style.display = matchesSearch ? '' : 'none';
+          if (matchesSearch) visibleCourses += 1;
+        });
+
+        const hasMatchingCourse = courseItems.length === 0 || visibleCourses > 0;
+        category.style.display = matchesCategory && hasMatchingCourse ? '' : 'none';
+      });
+    };
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        activeFilter = button.dataset.courseFilter || 'all';
+        filterButtons.forEach(option => option.classList.remove('active'));
+        button.classList.add('active');
+        applyCourseFilters();
+        document.querySelector('.category-section:not([style*="display: none"])')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    searchInput?.addEventListener('input', applyCourseFilters);
+    clearButton?.addEventListener('click', () => {
+      if (searchInput) searchInput.value = '';
+      applyCourseFilters();
+      searchInput?.focus();
+    });
+
+    applyCourseFilters();
   })();
 </script>
 <script src="/popup-form.js"></script>

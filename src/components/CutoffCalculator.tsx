@@ -174,7 +174,7 @@ export const CutoffCalculator: React.FC = () => {
           </div>
         </form>
 
-        <aside className="space-y-4" aria-live="polite">
+        <aside className="flex flex-col space-y-4" aria-live="polite">
           {result?.valid ? (
             <section className="rounded-3xl border border-[#d9e1eb] bg-white p-6 shadow-sm sm:p-7">
               <p className="text-sm font-semibold text-[#68717d]">{scheme.scoreLabel}</p>

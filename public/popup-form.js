@@ -330,31 +330,61 @@
     setTimeout(openModal, 7000);
   }
 
-  // Form submission handling
-  form?.addEventListener('submit', (e) => {
+  const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwlyV6QpT2XCuM5XhOF1VBKmZKJshN39CPyaFe6GmkO4TO7OhxNboOAo0W6lIyyBAYGpA/exec';
+
+  // Form submission handling (submit to Google Apps Script, no automatic WhatsApp redirect)
+  form?.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const name = document.getElementById('kalam-lead-name')?.value || '';
-    const phone = document.getElementById('kalam-lead-phone')?.value || '';
-    const email = document.getElementById('kalam-lead-email')?.value || '';
+    if (!form.reportValidity()) return;
+
+    const name = document.getElementById('kalam-lead-name')?.value.trim() || '';
+    const phone = document.getElementById('kalam-lead-phone')?.value.trim() || '';
+    const email = document.getElementById('kalam-lead-email')?.value.trim() || '';
     const qual = document.getElementById('kalam-lead-qualification')?.value || '';
     const state = document.getElementById('kalam-lead-state')?.value || '';
     const degree = document.getElementById('kalam-lead-degree')?.value || '';
-    const univ = document.getElementById('kalam-lead-university')?.value || '';
+    const univ = document.getElementById('kalam-lead-university')?.value.trim() || '';
 
-    // Create pre-filled WhatsApp message
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Submitting...';
+    }
+
+    const payload = new FormData();
+    payload.append('name', name);
+    payload.append('phone', phone);
+    payload.append('email', email);
+    payload.append('course', degree);
+    payload.append('location', [state, univ].filter(Boolean).join(' - '));
+    payload.append('message', [
+      email ? `Email: ${email}` : '',
+      qual ? `Qualification: ${qual}` : '',
+      univ ? `Preferred College: ${univ}` : ''
+    ].filter(Boolean).join('\n'));
+
     const msg = `*New Admission Application - Dr. Kalam Consultancy*%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Email:* ${encodeURIComponent(email)}%0A*Qualification:* ${encodeURIComponent(qual)}%0A*State:* ${encodeURIComponent(state)}%0A*Degree of Interest:* ${encodeURIComponent(degree)}%0A*Preferred University:* ${encodeURIComponent(univ)}`;
-
     if (waDirectLink) {
       waDirectLink.href = `https://wa.me/916381905987?text=${msg}`;
     }
 
-    // Hide form, show success view
-    form.classList.add('hidden');
-    successView?.classList.remove('hidden');
-
-    // Automatically navigate or open WhatsApp after 1.2 seconds
-    setTimeout(() => {
-      window.open(`https://wa.me/916381905987?text=${msg}`, '_blank');
-    }, 1200);
+    try {
+      await fetch(GOOGLE_SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        body: payload,
+      });
+      form.reset();
+      form.classList.add('hidden');
+      successView?.classList.remove('hidden');
+    } catch {
+      alert('Could not submit right now. Please try again or call +91 63819 05987.');
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnHtml;
+      }
+    }
   });
 })();

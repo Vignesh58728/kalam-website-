@@ -598,12 +598,15 @@
       });
     }
 
-    // Contact form: toggle custom enquiry input & submit via WhatsApp
+    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwlyV6QpT2XCuM5XhOF1VBKmZKJshN39CPyaFe6GmkO4TO7OhxNboOAo0W6lIyyBAYGpA/exec';
+
+    // Contact form: toggle custom enquiry input & submit to Google Apps Script
     const contactForm = document.getElementById('contact-form');
     const courseSelect = document.getElementById('course');
     const customEnquiryWrapper = document.getElementById('custom-enquiry-wrapper');
     const customEnquiryInput = document.getElementById('customEnquiry');
     const formFeedback = document.getElementById('form-feedback');
+    const submitBtn = contactForm?.querySelector('button[type="submit"]');
 
     courseSelect?.addEventListener('change', () => {
       const isGeneral = courseSelect.value === 'General Enquiry / Other';
@@ -618,8 +621,10 @@
       }
     });
 
-    contactForm?.addEventListener('submit', (e) => {
+    contactForm?.addEventListener('submit', async (e) => {
       e.preventDefault();
+      if (!contactForm.reportValidity()) return;
+
       const firstName = document.getElementById('firstName')?.value.trim() || '';
       const lastName = document.getElementById('lastName')?.value.trim() || '';
       const postalCode = document.getElementById('postalCode')?.value.trim() || '';
@@ -631,20 +636,54 @@
 
       const fullName = [firstName, lastName].filter(Boolean).join(' ');
       const courseLabel = customEnquiry ? `${course} - ${customEnquiry}` : course;
-      const lines = [
-        '*New Contact Enquiry - Dr. Kalam Consultancy*',
-        '',
-        `*Name:* ${fullName}`,
-        `*Phone:* ${phone}`,
-        `*Email:* ${email}`,
-        postalCode ? `*City / Pincode:* ${postalCode}` : '',
-        courseLabel ? `*Course / Enquiry:* ${courseLabel}` : '',
-        message ? `*Message:* ${message}` : ''
-      ].filter(Boolean);
 
-      formFeedback?.classList.remove('hidden');
-      const waUrl = `https://wa.me/916381905987?text=${encodeURIComponent(lines.join('\n'))}`;
-      window.open(waUrl, '_blank', 'noopener,noreferrer');
+      const payload = new FormData();
+      payload.append('name', fullName);
+      payload.append('phone', phone);
+      payload.append('email', email);
+      payload.append('course', courseLabel);
+      payload.append('location', postalCode);
+      payload.append('message', [email ? `Email: ${email}` : '', message].filter(Boolean).join('\n'));
+
+      const originalBtnText = submitBtn ? submitBtn.textContent : 'Submit';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+      }
+      if (formFeedback) {
+        formFeedback.classList.add('hidden');
+        formFeedback.classList.remove('text-red-600');
+        formFeedback.classList.add('text-emerald-600');
+      }
+
+      try {
+        await fetch(GOOGLE_SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          body: payload,
+        });
+        contactForm.reset();
+        customEnquiryWrapper?.classList.add('hidden');
+        if (customEnquiryInput) customEnquiryInput.required = false;
+        if (formFeedback) {
+          const span = formFeedback.querySelector('span');
+          if (span) span.textContent = 'Enquiry submitted successfully! We will contact you soon.';
+          formFeedback.classList.remove('hidden');
+        }
+      } catch {
+        if (formFeedback) {
+          formFeedback.classList.remove('text-emerald-600');
+          formFeedback.classList.add('text-red-600');
+          const span = formFeedback.querySelector('span');
+          if (span) span.textContent = 'Could not submit right now. Please call +91 63819 05987 or message us on WhatsApp.';
+          formFeedback.classList.remove('hidden');
+        }
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalBtnText;
+        }
+      }
     });
   })();
 </script>

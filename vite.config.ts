@@ -9,6 +9,11 @@ const root = fileURLToPath(new URL('.', import.meta.url))
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  resolve: {
+    alias: {
+      '@kalam/cutoff-calculator': resolve(root, 'packages/cutoff-calculator/src/index.ts'),
+    },
+  },
   build: {
     rollupOptions: {
       input: {

@@ -371,20 +371,22 @@
   <!-- ========================================== -->
   <!-- EXACT SHIKSHA STYLE HERO SECTION           -->
   <!-- ========================================== -->
-  <section class="w-full relative overflow-hidden bg-gradient-to-b from-[#f8fafc] via-[#f1f5f9] to-[#edf2f7] border-b border-gray-200 min-h-[480px] sm:min-h-[520px] lg:min-h-[560px] flex flex-col justify-between">
+  <section class="w-full relative overflow-hidden bg-white border-b border-gray-200 min-h-[480px] sm:min-h-[520px] lg:min-h-[560px] flex flex-col justify-between">
     
-    <!-- Background: Soft Library Backdrop Blur -->
-    <div class="absolute inset-0 bg-cover bg-right sm:bg-center pointer-events-none select-none opacity-20 mix-blend-multiply" style="background-image: url('/images/courses-hero-thinking-student.jpg'); filter: blur(5px) brightness(1.15);"></div>
-    <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/70 pointer-events-none"></div>
+    <!-- User Uploaded Panoramic Hero Background (Kalam Logo, Center Gradient, Student & Library) -->
+    <div class="absolute inset-0 bg-cover bg-right md:bg-center pointer-events-none select-none z-0" style="background-image: url('/images/courses-hero-banner.jpg'); background-repeat: no-repeat;"></div>
+    
+    <!-- Mobile Subtle Contrast Overlay (Guarantees readability on small phones) -->
+    <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent md:hidden pointer-events-none z-0"></div>
 
     <div class="max-w-7xl 2xl:max-w-[1400px] w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10 pb-16 relative z-10 flex-1 flex flex-col justify-center">
       
-      <!-- Container holding Left Scale, Center Content, and Right Student -->
+      <!-- Container holding Left Scale & Center Content -->
       <div class="relative w-full flex items-center justify-center">
         
         <!-- Left Side: Balance Scale Illustration (Desktop & Tablet) -->
-        <div class="hidden md:block absolute left-0 lg:left-4 bottom-0 lg:bottom-2 pointer-events-none select-none z-10">
-          <svg class="w-36 lg:w-48 xl:w-56 h-auto drop-shadow-xl" viewBox="0 0 280 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <div class="hidden md:block absolute left-0 lg:left-2 bottom-0 lg:bottom-2 pointer-events-none select-none z-10">
+          <svg class="w-32 lg:w-44 xl:w-52 h-auto drop-shadow-xl" viewBox="0 0 280 230" fill="none" xmlns="http://www.w3.org/2000/svg">
             <rect x="134" y="45" width="12" height="155" rx="6" fill="#94a3b8"/>
             <path d="M95 195 H185 V208 C185 212 181 216 177 216 H103 C99 216 95 212 95 208 Z" fill="#334155"/>
             <circle cx="140" cy="52" r="10" fill="#1e293b"/>
@@ -416,14 +418,7 @@
           </svg>
         </div>
 
-        <!-- Right Side: Thinking Student with Laptop (Desktop Only) -->
-        <div class="hidden lg:block absolute right-0 bottom-0 pointer-events-none select-none z-10 w-[280px] xl:w-[350px] 2xl:w-[400px]">
-          <img 
-            src="/images/courses-hero-thinking-student.jpg" 
-            alt="Student thinking about college admissions" 
-            class="w-full h-auto object-contain object-bottom drop-shadow-2xl rounded-t-2xl"
-          />
-        </div>
+
 
         <!-- Center: Headline + Frosted Dark Box + Comparison Text + Orange Button -->
         <div class="w-full max-w-2xl mx-auto flex flex-col items-center text-center z-20">

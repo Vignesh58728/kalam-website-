@@ -355,6 +355,58 @@
   </div>
 </header>
 
+<!-- Top Categories Sub-Navbar (Exact Shiksha Dark Teal Bar) -->
+<div class="w-full bg-[#035963] text-white text-xs font-bold tracking-wide border-b border-[#02444b] select-none sticky top-20 sm:top-24 z-40 shadow-xs">
+  <div class="max-w-7xl 2xl:max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 h-10 flex items-center justify-between">
+    <!-- Category Dropdowns -->
+    <div class="flex items-center gap-4 sm:gap-6 lg:gap-8 overflow-x-auto no-scrollbar py-2">
+      <a href="#category-management" class="hover:text-amber-300 transition-colors whitespace-nowrap flex items-center gap-1">
+        <span>MBA</span>
+        <span class="text-[10px] opacity-75">▾</span>
+      </a>
+      <a href="#category-be" class="hover:text-amber-300 transition-colors whitespace-nowrap flex items-center gap-1">
+        <span>ENGINEERING</span>
+        <span class="text-[10px] opacity-75">▾</span>
+      </a>
+      <a href="#category-medical" class="hover:text-amber-300 transition-colors whitespace-nowrap flex items-center gap-1">
+        <span>MEDICAL</span>
+        <span class="text-[10px] opacity-75">▾</span>
+      </a>
+      <a href="#category-nursing" class="hover:text-amber-300 transition-colors whitespace-nowrap flex items-center gap-1">
+        <span>NURSING</span>
+        <span class="text-[10px] opacity-75">▾</span>
+      </a>
+      <a href="#category-allied" class="hover:text-amber-300 transition-colors whitespace-nowrap flex items-center gap-1">
+        <span>ALLIED HEALTH</span>
+        <span class="text-[10px] opacity-75">▾</span>
+      </a>
+      <a href="#category-arts" class="hover:text-amber-300 transition-colors whitespace-nowrap flex items-center gap-1">
+        <span>ARTS &amp; SCIENCE</span>
+        <span class="text-[10px] opacity-75">▾</span>
+      </a>
+      <a href="#category-diploma" class="hover:text-amber-300 transition-colors whitespace-nowrap flex items-center gap-1">
+        <span>DIPLOMA &amp; LAW</span>
+        <span class="text-[10px] opacity-75">▾</span>
+      </a>
+      <a href="#category-agri" class="hover:text-amber-300 transition-colors whitespace-nowrap flex items-center gap-1">
+        <span>MORE</span>
+        <span class="text-[10px] opacity-75">▾</span>
+      </a>
+      <a href="/contact.html" class="hover:text-amber-300 transition-colors whitespace-nowrap flex items-center gap-1">
+        <span>COUNSELING</span>
+        <span class="text-[10px] opacity-75">▾</span>
+      </a>
+    </div>
+    <!-- Right Free Guidance Indicator -->
+    <div class="hidden md:flex items-center gap-4 shrink-0 text-white/90">
+      <a href="https://wa.me/916381905987" target="_blank" rel="noopener noreferrer" class="hover:text-white flex items-center gap-1.5 transition-colors text-xs font-semibold">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>Free Admission Guidance</span>
+      </a>
+    </div>
+  </div>
+</div>
+
 <main class="flex-1 w-full bg-white relative overflow-hidden">
   
   <!-- Background Kalam Logo Watermarks (Small) -->
@@ -369,174 +421,159 @@
   </div>
 
   <!-- ========================================== -->
-  <!-- SHIKSHA STYLE HERO SECTION               -->
+  <!-- EXACT SHIKSHA STYLE HERO SECTION           -->
   <!-- ========================================== -->
-  <section class="w-full relative overflow-hidden bg-gradient-to-b from-[#f8fafc] via-[#f1f5f9] to-white border-b border-gray-200">
-    <!-- Subtle background grid/ambient circles -->
-    <div class="absolute inset-0 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:20px_20px] opacity-60 pointer-events-none"></div>
+  <section class="w-full relative overflow-hidden bg-gradient-to-b from-[#f8fafc] via-[#f1f5f9] to-[#edf2f7] border-b border-gray-200 min-h-[480px] sm:min-h-[520px] lg:min-h-[560px] flex flex-col justify-between">
     
-    <div class="max-w-7xl 2xl:max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 py-8 sm:py-12 lg:py-14 relative z-10">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+    <!-- Background: Soft Library Backdrop Blur -->
+    <div class="absolute inset-0 bg-cover bg-right sm:bg-center pointer-events-none select-none opacity-20 mix-blend-multiply" style="background-image: url('/images/courses-hero-thinking-student.jpg'); filter: blur(5px) brightness(1.15);"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/70 pointer-events-none"></div>
+
+    <div class="max-w-7xl 2xl:max-w-[1400px] w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10 pb-16 relative z-10 flex-1 flex flex-col justify-center">
+      
+      <!-- Container holding Left Scale, Center Content, and Right Student -->
+      <div class="relative w-full flex items-center justify-center">
         
-        <!-- Left: Balance Scale Illustration + Headline + Search Box -->
-        <div class="lg:col-span-8 flex flex-col space-y-6">
+        <!-- Left Side: Balance Scale Illustration (Desktop & Tablet) -->
+        <div class="hidden md:block absolute left-0 lg:left-4 bottom-0 lg:bottom-2 pointer-events-none select-none z-10">
+          <svg class="w-36 lg:w-48 xl:w-56 h-auto drop-shadow-xl" viewBox="0 0 280 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="134" y="45" width="12" height="155" rx="6" fill="#94a3b8"/>
+            <path d="M95 195 H185 V208 C185 212 181 216 177 216 H103 C99 216 95 212 95 208 Z" fill="#334155"/>
+            <circle cx="140" cy="52" r="10" fill="#1e293b"/>
+            <rect x="25" y="48" width="230" height="8" rx="4" fill="#64748b" transform="rotate(-3 140 52)"/>
+            <g transform="translate(18, 14)">
+              <line x1="35" y1="46" x2="8" y2="96" stroke="#94a3b8" stroke-width="2.5"/>
+              <line x1="35" y1="46" x2="62" y2="96" stroke="#94a3b8" stroke-width="2.5"/>
+              <rect x="4" y="94" width="62" height="7" rx="3.5" fill="#475569"/>
+              <rect x="9" y="101" width="52" height="64" rx="6" fill="#0284c7" filter="drop-shadow(0 3px 6px rgba(0,0,0,0.2))"/>
+              <polygon points="12,117 35,105 58,117" fill="#ffffff"/>
+              <rect x="16" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
+              <rect x="26" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
+              <rect x="36" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
+              <rect x="46" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
+              <rect x="27" y="148" width="14" height="17" rx="2" fill="#bae6fd"/>
+            </g>
+            <g transform="translate(192, 26)">
+              <line x1="35" y1="36" x2="8" y2="86" stroke="#94a3b8" stroke-width="2.5"/>
+              <line x1="35" y1="36" x2="62" y2="86" stroke="#94a3b8" stroke-width="2.5"/>
+              <rect x="4" y="84" width="62" height="7" rx="3.5" fill="#475569"/>
+              <rect x="9" y="91" width="52" height="64" rx="6" fill="#f59e0b" filter="drop-shadow(0 3px 6px rgba(0,0,0,0.2))"/>
+              <polygon points="12,107 35,95 58,107" fill="#ffffff"/>
+              <rect x="16" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
+              <rect x="26" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
+              <rect x="36" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
+              <rect x="46" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
+              <rect x="27" y="138" width="14" height="17" rx="2" fill="#fef3c7"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Right Side: Thinking Student with Laptop (Desktop Only) -->
+        <div class="hidden lg:block absolute right-0 bottom-0 pointer-events-none select-none z-10 w-[280px] xl:w-[350px] 2xl:w-[400px]">
+          <img 
+            src="/images/courses-hero-thinking-student.jpg" 
+            alt="Student thinking about college admissions" 
+            class="w-full h-auto object-contain object-bottom drop-shadow-2xl rounded-t-2xl"
+          />
+        </div>
+
+        <!-- Center: Headline + Frosted Dark Box + Comparison Text + Orange Button -->
+        <div class="w-full max-w-2xl mx-auto flex flex-col items-center text-center z-20">
           
-          <div class="flex flex-col sm:flex-row items-center sm:items-start gap-4 sm:gap-6">
-            <!-- Balance Scale Illustration (Comparing Colleges) -->
-            <div class="shrink-0">
-              <svg class="w-28 sm:w-36 lg:w-40 h-auto drop-shadow-md select-none" viewBox="0 0 280 230" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <!-- Base Stand -->
-                <rect x="134" y="45" width="12" height="155" rx="6" fill="#94a3b8"/>
-                <path d="M95 195 H185 V208 C185 212 181 216 177 216 H103 C99 216 95 212 95 208 Z" fill="#475569"/>
-                <!-- Central Pivot -->
-                <circle cx="140" cy="52" r="10" fill="#334155"/>
-                <!-- Balance Beam (slight tilt) -->
-                <rect x="25" y="48" width="230" height="8" rx="4" fill="#64748b" transform="rotate(-3 140 52)"/>
-                
-                <!-- Left College Pan (Teal / Blue) -->
-                <g transform="translate(18, 14)">
-                  <line x1="35" y1="46" x2="8" y2="96" stroke="#94a3b8" stroke-width="2.5"/>
-                  <line x1="35" y1="46" x2="62" y2="96" stroke="#94a3b8" stroke-width="2.5"/>
-                  <rect x="4" y="94" width="62" height="7" rx="3.5" fill="#475569"/>
-                  <!-- Building Body -->
-                  <rect x="9" y="101" width="52" height="64" rx="6" fill="#0284c7" filter="drop-shadow(0 3px 6px rgba(0,0,0,0.2))"/>
-                  <!-- Pediment Triangle -->
-                  <polygon points="12,117 35,105 58,117" fill="#ffffff"/>
-                  <!-- Columns -->
-                  <rect x="16" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
-                  <rect x="26" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
-                  <rect x="36" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
-                  <rect x="46" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
-                  <!-- Door -->
-                  <rect x="27" y="148" width="14" height="17" rx="2" fill="#bae6fd"/>
-                </g>
-                
-                <!-- Right College Pan (Orange / Gold) -->
-                <g transform="translate(192, 26)">
-                  <line x1="35" y1="36" x2="8" y2="86" stroke="#94a3b8" stroke-width="2.5"/>
-                  <line x1="35" y1="36" x2="62" y2="86" stroke="#94a3b8" stroke-width="2.5"/>
-                  <rect x="4" y="84" width="62" height="7" rx="3.5" fill="#475569"/>
-                  <!-- Building Body -->
-                  <rect x="9" y="91" width="52" height="64" rx="6" fill="#f59e0b" filter="drop-shadow(0 3px 6px rgba(0,0,0,0.2))"/>
-                  <!-- Pediment Triangle -->
-                  <polygon points="12,107 35,95 58,107" fill="#ffffff"/>
-                  <!-- Columns -->
-                  <rect x="16" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
-                  <rect x="26" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
-                  <rect x="36" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
-                  <rect x="46" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
-                  <!-- Door -->
-                  <rect x="27" y="138" width="14" height="17" rx="2" fill="#fef3c7"/>
-                </g>
-              </svg>
-            </div>
-            
-            <!-- Headline Text (Shiksha style) -->
-            <div class="text-center sm:text-left space-y-1 sm:space-y-2">
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-900 border border-amber-200 shadow-xs">
-                🎓 100% Free College Admission Guidance
-              </span>
-              <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-black text-gray-900 tracking-tight leading-[1.12]">
-                Confused in finalizing <br class="hidden sm:inline">
-                <span class="text-gray-900">your </span><span class="text-brand-blue underline decoration-amber-500 decoration-wavy decoration-2">college?</span>
-              </h1>
-              <p class="text-xs sm:text-sm text-gray-600 font-medium">
-                கல்லூரி &amp; பாடப்பிரிவு சேர்க்கையில் சரியான வழிகாட்டல் வேண்டுமா?
-              </p>
-            </div>
+          <!-- Mobile Balance Scale (Visible on Small Screens) -->
+          <div class="block md:hidden mb-2">
+            <svg class="w-24 h-auto drop-shadow-md select-none mx-auto" viewBox="0 0 280 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="134" y="45" width="12" height="155" rx="6" fill="#94a3b8"/>
+              <path d="M95 195 H185 V208 C185 212 181 216 177 216 H103 C99 216 95 212 95 208 Z" fill="#334155"/>
+              <circle cx="140" cy="52" r="10" fill="#1e293b"/>
+              <rect x="25" y="48" width="230" height="8" rx="4" fill="#64748b" transform="rotate(-3 140 52)"/>
+              <g transform="translate(18, 14)">
+                <line x1="35" y1="46" x2="8" y2="96" stroke="#94a3b8" stroke-width="2.5"/>
+                <line x1="35" y1="46" x2="62" y2="96" stroke="#94a3b8" stroke-width="2.5"/>
+                <rect x="4" y="94" width="62" height="7" rx="3.5" fill="#475569"/>
+                <rect x="9" y="101" width="52" height="64" rx="6" fill="#0284c7"/>
+                <polygon points="12,117 35,105 58,117" fill="#ffffff"/>
+              </g>
+              <g transform="translate(192, 26)">
+                <line x1="35" y1="36" x2="8" y2="86" stroke="#94a3b8" stroke-width="2.5"/>
+                <line x1="35" y1="36" x2="62" y2="86" stroke="#94a3b8" stroke-width="2.5"/>
+                <rect x="4" y="84" width="62" height="7" rx="3.5" fill="#475569"/>
+                <rect x="9" y="91" width="52" height="64" rx="6" fill="#f59e0b"/>
+                <polygon points="12,107 35,95 58,107" fill="#ffffff"/>
+              </g>
+            </svg>
           </div>
-          
-          <!-- Frosted Dark Interactive Card (Exact Shiksha Style) -->
-          <div class="w-full bg-[#1e293b]/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 text-white shadow-xl border border-slate-700/60 relative">
-            <h2 class="text-base sm:text-xl font-bold tracking-tight text-white mb-1.5">
+
+          <!-- Main Bold Headline (Exact Shiksha: 2 lines) -->
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-gray-900 tracking-tight leading-[1.05] mb-2 sm:mb-3 drop-shadow-xs">
+            Confused in finalizing <br>
+            <span class="text-gray-900">your college?</span>
+          </h1>
+
+          <!-- Frosted Dark Interactive Card (Exact Shiksha Container) -->
+          <div class="w-full bg-[#374151]/95 backdrop-blur-md rounded-xl p-4 sm:p-5 text-white shadow-2xl border border-white/10 mt-1 mb-3">
+            <h2 class="text-sm sm:text-lg font-bold tracking-tight text-white mb-1">
               Find Colleges, Courses &amp; Exams that are Best for You
             </h2>
             
-            <div class="text-[12px] sm:text-xs text-slate-300 font-semibold flex flex-wrap items-center gap-x-2.5 gap-y-1 mb-4">
-              <span class="text-amber-400 font-bold">65+ Partner Colleges</span>
-              <span class="text-slate-500">•</span>
-              <span>150+ Courses</span>
-              <span class="text-slate-500">•</span>
-              <span>2,500+ Admissions</span>
-              <span class="text-slate-500">•</span>
+            <p class="text-[11px] sm:text-xs text-slate-200 font-semibold mb-3">
+              <span class="text-amber-300 font-bold">65+ Partner Colleges</span> • 
+              <span>150+ Courses</span> • 
+              <span>2,500+ Admissions</span> • 
               <span>15+ Years Trust</span>
-            </div>
-            
-            <!-- Search Box with Orange Search Button -->
-            <div class="flex items-center w-full bg-white rounded-lg overflow-hidden p-1 shadow-inner focus-within:ring-2 focus-within:ring-amber-500">
-              <div class="pl-2.5 text-gray-400">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
-                </svg>
-              </div>
+            </p>
+
+            <!-- Search Bar with Orange Button -->
+            <div class="flex items-center w-full bg-white rounded-md overflow-hidden shadow-inner focus-within:ring-2 focus-within:ring-amber-500">
               <input 
                 type="search" 
                 id="course-search" 
-                placeholder="Search Colleges, Courses, Exams, Questions and Articles..." 
-                class="course-search flex-1 px-3 py-2 sm:py-2.5 text-xs sm:text-sm text-gray-900 placeholder-gray-400 border-none outline-none focus:outline-none focus:ring-0 bg-transparent"
+                placeholder="Search Colleges, Courses, Exams, Questions and Articles" 
+                class="course-search flex-1 px-3.5 py-2.5 sm:py-3 text-xs sm:text-sm text-gray-900 placeholder-gray-400 border-none outline-none focus:outline-none focus:ring-0 bg-transparent"
                 autocomplete="off"
               />
               <button 
                 type="button" 
-                id="course-search-clear" 
-                class="hidden sm:inline-block px-2.5 text-xs text-gray-400 hover:text-gray-600 font-medium"
-                title="Clear Search"
-              >
-                Clear
-              </button>
-              <button 
-                type="button" 
-                class="bg-[#ff6f00] hover:bg-[#e66300] active:scale-95 text-white font-bold px-4 sm:px-7 py-2 sm:py-2.5 text-xs sm:text-sm rounded-md transition-all flex items-center gap-1.5 shrink-0 shadow-sm cursor-pointer"
+                id="hero-search-btn"
+                class="bg-[#ff7a00] hover:bg-[#e66a00] active:scale-95 text-white font-bold px-5 sm:px-8 py-2.5 sm:py-3 text-xs sm:text-sm transition-all flex items-center justify-center shrink-0 cursor-pointer shadow-sm"
               >
                 <span>Search</span>
               </button>
             </div>
+          </div>
 
-            <!-- Compare Colleges & Links Action Row -->
-            <div class="mt-4 pt-1 flex flex-wrap items-center justify-between gap-3">
-              <a 
-                href="https://wa.me/916381905987?text=Hello%20Dr.%20Kalam%20Consultancy,%20I%20am%20confused%20in%20finalizing%20my%20college%20and%20course.%20Please%20guide%20me!" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                class="bg-[#ff7a00] hover:bg-[#e06900] text-white font-extrabold px-6 py-2.5 sm:py-3 rounded-lg text-sm sm:text-base shadow-lg hover:shadow-orange-500/25 hover:scale-105 active:scale-95 transition-all inline-flex items-center gap-2"
-              >
-                <span>Compare colleges!</span>
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-                </svg>
-              </a>
-              
-              <a 
-                href="/colleges.html" 
-                class="text-xs sm:text-sm text-slate-300 hover:text-white font-semibold underline underline-offset-4 transition-colors"
-              >
-                Compare Colleges (view details) →
-              </a>
-            </div>
+          <!-- "Compare them on fees, placements & rankings" (Exact Shiksha Text) -->
+          <p class="text-sm sm:text-base lg:text-lg font-bold text-gray-900 tracking-tight mt-1 mb-3">
+            Compare them on <span class="text-[#00695c] font-extrabold underline decoration-teal-400 decoration-2">fees, placements &amp; rankings</span>
+          </p>
+
+          <!-- Orange CTA Button: "Compare colleges!" (Exact Shiksha Orange Button) -->
+          <div class="flex flex-col items-center">
+            <a 
+              href="https://wa.me/916381905987?text=Hello%20Dr.%20Kalam%20Consultancy,%20I%20am%20confused%20in%20finalizing%20my%20college%20and%20course.%20Please%20guide%20me!" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="bg-gradient-to-r from-[#ff8800] to-[#ff6f00] hover:from-[#f07b00] hover:to-[#e65a00] text-white font-black px-8 sm:px-12 py-3 sm:py-3.5 rounded-lg text-base sm:text-lg shadow-xl hover:shadow-orange-500/30 hover:scale-105 active:scale-95 transition-all inline-flex items-center gap-2"
+            >
+              <span>Compare colleges!</span>
+            </a>
+            
+            <a 
+              href="/colleges.html" 
+              class="text-xs sm:text-[13px] text-gray-700 hover:text-brand-blue font-bold mt-2 hover:underline transition-colors"
+            >
+              Compare Colleges <span class="font-normal text-gray-500">(view details)</span>
+            </a>
           </div>
-          
+
         </div>
-        
-        <!-- Right: Thinking Student with Laptop (Photo matching Shiksha) -->
-        <div class="lg:col-span-4 flex items-center justify-center lg:justify-end">
-          <div class="relative w-full max-w-[380px] sm:max-w-[440px] lg:max-w-none rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-white group">
-            <img 
-              src="/images/courses-hero-thinking-student.jpg" 
-              alt="Confused in finalizing your college - Dr. Kalam Educational Consultancy" 
-              class="w-full h-auto object-cover group-hover:scale-102 transition-transform duration-500"
-            />
-            <!-- Gradient Overlay for visual polish -->
-            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-4">
-              <div class="text-white">
-                <p class="text-xs font-bold uppercase tracking-wider text-amber-300">Dr. Kalam Career Guidance</p>
-                <p class="text-sm font-semibold">Expert guidance for engineering, medical &amp; arts admissions</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        
+
       </div>
+
     </div>
+
+    <!-- Bottom Dark Gradient Fade Overlay (Exact Shiksha Transition) -->
+    <div class="w-full h-12 bg-gradient-to-t from-black/50 via-black/20 to-transparent pointer-events-none -mt-12 relative z-10"></div>
   </section>
   
   <!-- ========================================== -->
@@ -1781,6 +1818,12 @@
       if (searchInput) searchInput.value = '';
       applyCourseFilters();
       searchInput?.focus();
+    });
+
+    const heroSearchBtn = document.getElementById('hero-search-btn');
+    heroSearchBtn?.addEventListener('click', () => {
+      applyCourseFilters();
+      document.querySelector('.category-section:not([style*="display: none"])')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
 
     applyCourseFilters();

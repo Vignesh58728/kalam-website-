@@ -368,44 +368,269 @@
     <img src="/images/kalam-emblem-circle.png" alt="" class="w-[180px] sm:w-[220px] md:w-[260px] h-auto object-contain opacity-10 mix-blend-multiply" />
   </div>
 
-  <section class="courses-hero w-full border-b border-[#edf1f7] px-4 sm:px-6 lg:px-10 relative z-10">
-    <div class="max-w-7xl 2xl:max-w-[1400px] mx-auto py-10 sm:py-12 lg:py-14">
-      <div class="flex flex-col gap-6">
-        <div>
-          <p class="mb-2 text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-brand-blue">Course Guides &amp; Resources</p>
-          <h1 class="max-w-3xl text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-neutral-heading">
-            Find the right course for your future
-          </h1>
-          <p class="mt-3 max-w-2xl text-sm sm:text-base leading-7 text-neutral-body">
-            Explore popular undergraduate, postgraduate, medical, diploma and professional programmes with trusted admission guidance.
-          </p>
-        </div>
-
-        <div class="rounded-2xl border border-[#e7edf6] bg-white p-3 shadow-[0_12px_35px_rgba(16,24,40,0.07)]">
-          <label for="course-search" class="sr-only">Search courses</label>
-          <div class="flex flex-col gap-3 sm:flex-row">
-            <div class="relative flex-1">
-              <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-[20px] text-[#94a3b8]" aria-hidden="true">search</span>
-              <input id="course-search" type="search" placeholder="Search a course, for example MBBS or MBA" class="course-search h-12 w-full rounded-xl border border-[#dfe6ef] bg-[#f8fafc] pl-11 pr-4 text-sm text-neutral-heading" autocomplete="off">
+  <!-- ========================================== -->
+  <!-- SHIKSHA STYLE HERO SECTION               -->
+  <!-- ========================================== -->
+  <section class="w-full relative overflow-hidden bg-gradient-to-b from-[#f8fafc] via-[#f1f5f9] to-white border-b border-gray-200">
+    <!-- Subtle background grid/ambient circles -->
+    <div class="absolute inset-0 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:20px_20px] opacity-60 pointer-events-none"></div>
+    
+    <div class="max-w-7xl 2xl:max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 py-8 sm:py-12 lg:py-14 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <!-- Left: Balance Scale Illustration + Headline + Search Box -->
+        <div class="lg:col-span-8 flex flex-col space-y-6">
+          
+          <div class="flex flex-col sm:flex-row items-center sm:items-start gap-4 sm:gap-6">
+            <!-- Balance Scale Illustration (Comparing Colleges) -->
+            <div class="shrink-0">
+              <svg class="w-28 sm:w-36 lg:w-40 h-auto drop-shadow-md select-none" viewBox="0 0 280 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Base Stand -->
+                <rect x="134" y="45" width="12" height="155" rx="6" fill="#94a3b8"/>
+                <path d="M95 195 H185 V208 C185 212 181 216 177 216 H103 C99 216 95 212 95 208 Z" fill="#475569"/>
+                <!-- Central Pivot -->
+                <circle cx="140" cy="52" r="10" fill="#334155"/>
+                <!-- Balance Beam (slight tilt) -->
+                <rect x="25" y="48" width="230" height="8" rx="4" fill="#64748b" transform="rotate(-3 140 52)"/>
+                
+                <!-- Left College Pan (Teal / Blue) -->
+                <g transform="translate(18, 14)">
+                  <line x1="35" y1="46" x2="8" y2="96" stroke="#94a3b8" stroke-width="2.5"/>
+                  <line x1="35" y1="46" x2="62" y2="96" stroke="#94a3b8" stroke-width="2.5"/>
+                  <rect x="4" y="94" width="62" height="7" rx="3.5" fill="#475569"/>
+                  <!-- Building Body -->
+                  <rect x="9" y="101" width="52" height="64" rx="6" fill="#0284c7" filter="drop-shadow(0 3px 6px rgba(0,0,0,0.2))"/>
+                  <!-- Pediment Triangle -->
+                  <polygon points="12,117 35,105 58,117" fill="#ffffff"/>
+                  <!-- Columns -->
+                  <rect x="16" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
+                  <rect x="26" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
+                  <rect x="36" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
+                  <rect x="46" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
+                  <!-- Door -->
+                  <rect x="27" y="148" width="14" height="17" rx="2" fill="#bae6fd"/>
+                </g>
+                
+                <!-- Right College Pan (Orange / Gold) -->
+                <g transform="translate(192, 26)">
+                  <line x1="35" y1="36" x2="8" y2="86" stroke="#94a3b8" stroke-width="2.5"/>
+                  <line x1="35" y1="36" x2="62" y2="86" stroke="#94a3b8" stroke-width="2.5"/>
+                  <rect x="4" y="84" width="62" height="7" rx="3.5" fill="#475569"/>
+                  <!-- Building Body -->
+                  <rect x="9" y="91" width="52" height="64" rx="6" fill="#f59e0b" filter="drop-shadow(0 3px 6px rgba(0,0,0,0.2))"/>
+                  <!-- Pediment Triangle -->
+                  <polygon points="12,107 35,95 58,107" fill="#ffffff"/>
+                  <!-- Columns -->
+                  <rect x="16" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
+                  <rect x="26" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
+                  <rect x="36" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
+                  <rect x="46" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
+                  <!-- Door -->
+                  <rect x="27" y="138" width="14" height="17" rx="2" fill="#fef3c7"/>
+                </g>
+              </svg>
             </div>
-            <button type="button" id="course-search-clear" class="h-12 rounded-xl border border-[#dfe6ef] px-5 text-sm font-bold text-neutral-heading hover:border-brand-blue hover:text-brand-blue transition-colors">
-              Clear
-            </button>
+            
+            <!-- Headline Text (Shiksha style) -->
+            <div class="text-center sm:text-left space-y-1 sm:space-y-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-900 border border-amber-200 shadow-xs">
+                🎓 100% Free College Admission Guidance
+              </span>
+              <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-black text-gray-900 tracking-tight leading-[1.12]">
+                Confused in finalizing <br class="hidden sm:inline">
+                <span class="text-gray-900">your </span><span class="text-brand-blue underline decoration-amber-500 decoration-wavy decoration-2">college?</span>
+              </h1>
+              <p class="text-xs sm:text-sm text-gray-600 font-medium">
+                கல்லூரி &amp; பாடப்பிரிவு சேர்க்கையில் சரியான வழிகாட்டல் வேண்டுமா?
+              </p>
+            </div>
+          </div>
+          
+          <!-- Frosted Dark Interactive Card (Exact Shiksha Style) -->
+          <div class="w-full bg-[#1e293b]/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 text-white shadow-xl border border-slate-700/60 relative">
+            <h2 class="text-base sm:text-xl font-bold tracking-tight text-white mb-1.5">
+              Find Colleges, Courses &amp; Exams that are Best for You
+            </h2>
+            
+            <div class="text-[12px] sm:text-xs text-slate-300 font-semibold flex flex-wrap items-center gap-x-2.5 gap-y-1 mb-4">
+              <span class="text-amber-400 font-bold">65+ Partner Colleges</span>
+              <span class="text-slate-500">•</span>
+              <span>150+ Courses</span>
+              <span class="text-slate-500">•</span>
+              <span>2,500+ Admissions</span>
+              <span class="text-slate-500">•</span>
+              <span>15+ Years Trust</span>
+            </div>
+            
+            <!-- Search Box with Orange Search Button -->
+            <div class="flex items-center w-full bg-white rounded-lg overflow-hidden p-1 shadow-inner focus-within:ring-2 focus-within:ring-amber-500">
+              <div class="pl-2.5 text-gray-400">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                </svg>
+              </div>
+              <input 
+                type="search" 
+                id="course-search" 
+                placeholder="Search Colleges, Courses, Exams, Questions and Articles..." 
+                class="course-search flex-1 px-3 py-2 sm:py-2.5 text-xs sm:text-sm text-gray-900 placeholder-gray-400 border-none outline-none focus:outline-none focus:ring-0 bg-transparent"
+                autocomplete="off"
+              />
+              <button 
+                type="button" 
+                id="course-search-clear" 
+                class="hidden sm:inline-block px-2.5 text-xs text-gray-400 hover:text-gray-600 font-medium"
+                title="Clear Search"
+              >
+                Clear
+              </button>
+              <button 
+                type="button" 
+                class="bg-[#ff6f00] hover:bg-[#e66300] active:scale-95 text-white font-bold px-4 sm:px-7 py-2 sm:py-2.5 text-xs sm:text-sm rounded-md transition-all flex items-center gap-1.5 shrink-0 shadow-sm cursor-pointer"
+              >
+                <span>Search</span>
+              </button>
+            </div>
+
+            <!-- Compare Colleges & Links Action Row -->
+            <div class="mt-4 pt-1 flex flex-wrap items-center justify-between gap-3">
+              <a 
+                href="https://wa.me/916381905987?text=Hello%20Dr.%20Kalam%20Consultancy,%20I%20am%20confused%20in%20finalizing%20my%20college%20and%20course.%20Please%20guide%20me!" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                class="bg-[#ff7a00] hover:bg-[#e06900] text-white font-extrabold px-6 py-2.5 sm:py-3 rounded-lg text-sm sm:text-base shadow-lg hover:shadow-orange-500/25 hover:scale-105 active:scale-95 transition-all inline-flex items-center gap-2"
+              >
+                <span>Compare colleges!</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                </svg>
+              </a>
+              
+              <a 
+                href="/colleges.html" 
+                class="text-xs sm:text-sm text-slate-300 hover:text-white font-semibold underline underline-offset-4 transition-colors"
+              >
+                Compare Colleges (view details) →
+              </a>
+            </div>
+          </div>
+          
+        </div>
+        
+        <!-- Right: Thinking Student with Laptop (Photo matching Shiksha) -->
+        <div class="lg:col-span-4 flex items-center justify-center lg:justify-end">
+          <div class="relative w-full max-w-[380px] sm:max-w-[440px] lg:max-w-none rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-white group">
+            <img 
+              src="/images/courses-hero-thinking-student.jpg" 
+              alt="Confused in finalizing your college - Dr. Kalam Educational Consultancy" 
+              class="w-full h-auto object-cover group-hover:scale-102 transition-transform duration-500"
+            />
+            <!-- Gradient Overlay for visual polish -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-4">
+              <div class="text-white">
+                <p class="text-xs font-bold uppercase tracking-wider text-amber-300">Dr. Kalam Career Guidance</p>
+                <p class="text-sm font-semibold">Expert guidance for engineering, medical &amp; arts admissions</p>
+              </div>
+            </div>
           </div>
         </div>
-
-        <div id="course-filter-tabs" class="flex gap-2 overflow-x-auto pb-1" aria-label="Filter course categories">
-          <button type="button" data-course-filter="all" class="course-filter active shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">All Courses</button>
-          <button type="button" data-course-filter="engineering" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">Engineering</button>
-          <button type="button" data-course-filter="medical" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">Medical &amp; Health</button>
-          <button type="button" data-course-filter="arts" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">Arts &amp; Science</button>
-          <button type="button" data-course-filter="management" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">Management</button>
-          <button type="button" data-course-filter="diploma" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">Diploma &amp; Law</button>
-          <button type="button" data-course-filter="agriculture" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-4 py-2.5 text-sm font-bold text-neutral-heading transition-colors">Agriculture &amp; Sports</button>
-        </div>
+        
       </div>
     </div>
   </section>
+  
+  <!-- ========================================== -->
+  <!-- SHIKSHA STYLE FEATURED PARTNER COLLEGES    -->
+  <!-- ========================================== -->
+  <section class="w-full bg-[#f8fafc] border-b border-gray-200 py-3 sm:py-4 px-4 sm:px-6 lg:px-10">
+    <div class="max-w-7xl 2xl:max-w-[1400px] mx-auto flex flex-col md:flex-row items-stretch md:items-center gap-3">
+      
+      <!-- Featured Tab Badge (Like Shiksha) -->
+      <div class="shrink-0 flex items-center justify-between md:flex-col md:justify-center bg-white border border-gray-200 rounded-md px-3 py-2 shadow-xs md:w-24">
+        <span class="text-[11px] font-black uppercase tracking-widest text-brand-blue md:-rotate-90 md:my-2">
+          Featured
+        </span>
+        <span class="text-[10px] text-gray-500 font-semibold md:hidden">Top Partner Colleges</span>
+      </div>
+      
+      <!-- Horizontal Cards Row -->
+      <div class="flex-1 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 overflow-x-auto pb-1 md:pb-0">
+        
+        <!-- College Card 1: SKCET -->
+        <a href="/colleges.html" class="flex flex-col bg-white border border-gray-200 rounded-md overflow-hidden hover:shadow-md hover:border-brand-blue transition-all group">
+          <div class="p-2.5 flex items-center gap-2.5">
+            <img src="/images/logos/skcet.png" alt="Sri Krishna Institutions" class="h-9 w-auto max-w-[55px] object-contain shrink-0">
+            <div class="min-w-0 flex-1">
+              <h3 class="text-xs font-bold text-gray-900 group-hover:text-brand-blue truncate uppercase">Sri Krishna Institutions</h3>
+              <p class="text-[11px] text-gray-500 flex items-center gap-1">📍 Coimbatore <span class="ml-auto text-[11px] text-brand-blue font-semibold">Learn More</span></p>
+            </div>
+          </div>
+          <div class="bg-[#0b1b36] text-white text-[10.5px] font-medium py-1 px-2.5 truncate">
+            Accredited With NAAC "A++" | Admissions Open 2026-27!
+          </div>
+        </a>
+
+        <!-- College Card 2: KCT -->
+        <a href="/colleges.html" class="flex flex-col bg-white border border-gray-200 rounded-md overflow-hidden hover:shadow-md hover:border-brand-blue transition-all group">
+          <div class="p-2.5 flex items-center gap-2.5">
+            <img src="/images/logos/kct.png" alt="Kumaraguru College of Technology" class="h-9 w-auto max-w-[55px] object-contain shrink-0">
+            <div class="min-w-0 flex-1">
+              <h3 class="text-xs font-bold text-gray-900 group-hover:text-brand-blue truncate uppercase">Kumaraguru College of Tech</h3>
+              <p class="text-[11px] text-gray-500 flex items-center gap-1">📍 Coimbatore <span class="ml-auto text-[11px] text-brand-blue font-semibold">Learn More</span></p>
+            </div>
+          </div>
+          <div class="bg-[#0b1b36] text-white text-[10.5px] font-medium py-1 px-2.5 truncate">
+            Ranked Top Engineering College in India | Admissions Open!
+          </div>
+        </a>
+
+        <!-- College Card 3: PSG Tech -->
+        <a href="/colleges.html" class="flex flex-col bg-white border border-gray-200 rounded-md overflow-hidden hover:shadow-md hover:border-brand-blue transition-all group">
+          <div class="p-2.5 flex items-center gap-2.5">
+            <img src="/images/logos/psg.png" alt="PSG College of Technology" class="h-9 w-auto max-w-[55px] object-contain shrink-0">
+            <div class="min-w-0 flex-1">
+              <h3 class="text-xs font-bold text-gray-900 group-hover:text-brand-blue truncate uppercase">PSG College of Technology</h3>
+              <p class="text-[11px] text-gray-500 flex items-center gap-1">📍 Coimbatore <span class="ml-auto text-[11px] text-brand-blue font-semibold">Learn More</span></p>
+            </div>
+          </div>
+          <div class="bg-[#0b1b36] text-white text-[10.5px] font-medium py-1 px-2.5 truncate">
+            Ranked Top Autonomous Institution in Tamil Nadu
+          </div>
+        </a>
+
+        <!-- College Card 4: VIT Chennai -->
+        <a href="/colleges.html" class="flex flex-col bg-white border border-gray-200 rounded-md overflow-hidden hover:shadow-md hover:border-brand-blue transition-all group">
+          <div class="p-2.5 flex items-center gap-2.5">
+            <img src="/images/logos/vit.png" alt="VIT Chennai" class="h-9 w-auto max-w-[55px] object-contain shrink-0">
+            <div class="min-w-0 flex-1">
+              <h3 class="text-xs font-bold text-gray-900 group-hover:text-brand-blue truncate uppercase">VIT Chennai</h3>
+              <p class="text-[11px] text-gray-500 flex items-center gap-1">📍 Chennai <span class="ml-auto text-[11px] text-brand-blue font-semibold">Learn More</span></p>
+            </div>
+          </div>
+          <div class="bg-[#0b1b36] text-white text-[10.5px] font-medium py-1 px-2.5 truncate">
+            NIRF Top Ranked Private University | Admissions Open
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- CATEGORY FILTER QUICK-NAVIGATION PILLS     -->
+  <!-- ========================================== -->
+  <nav class="sticky top-20 sm:top-24 z-30 bg-white/95 backdrop-blur-md border-b border-gray-200 py-2.5 px-4 sm:px-6 shadow-xs">
+    <div id="course-filter-tabs" class="max-w-7xl 2xl:max-w-[1400px] mx-auto flex items-center gap-2 overflow-x-auto no-scrollbar scroll-smooth" aria-label="Filter course categories">
+      <span class="text-xs font-bold text-gray-400 uppercase tracking-wider shrink-0 mr-1">Browse:</span>
+      <button type="button" data-course-filter="all" class="course-filter active shrink-0 rounded-full border border-[#dfe6ef] bg-white px-3.5 py-1.5 text-xs sm:text-sm font-bold text-neutral-heading transition-colors">All Courses</button>
+      <button type="button" data-course-filter="engineering" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-3.5 py-1.5 text-xs sm:text-sm font-bold text-neutral-heading transition-colors">Engineering</button>
+      <button type="button" data-course-filter="medical" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-3.5 py-1.5 text-xs sm:text-sm font-bold text-neutral-heading transition-colors">Medical &amp; Health</button>
+      <button type="button" data-course-filter="arts" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-3.5 py-1.5 text-xs sm:text-sm font-bold text-neutral-heading transition-colors">Arts &amp; Science</button>
+      <button type="button" data-course-filter="management" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-3.5 py-1.5 text-xs sm:text-sm font-bold text-neutral-heading transition-colors">Management</button>
+      <button type="button" data-course-filter="diploma" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-3.5 py-1.5 text-xs sm:text-sm font-bold text-neutral-heading transition-colors">Diploma &amp; Law</button>
+      <button type="button" data-course-filter="agriculture" class="course-filter shrink-0 rounded-full border border-[#dfe6ef] bg-white px-3.5 py-1.5 text-xs sm:text-sm font-bold text-neutral-heading transition-colors">Agriculture &amp; Sports</button>
+    </div>
+  </nav>
 
   <!-- Courses Section -->
   <section class="w-full py-8 lg:py-12 px-4 sm:px-6 lg:px-10 xl:px-12 max-w-7xl 2xl:max-w-[1400px] mx-auto relative z-10">

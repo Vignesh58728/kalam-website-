@@ -369,147 +369,224 @@
   </div>
 
   <!-- ========================================== -->
-  <!-- EXACT SHIKSHA STYLE HERO SECTION           -->
+  <!-- SHIKSHA STREAM & CAREER EXPLORE HUB        -->
   <!-- ========================================== -->
-  <section class="w-full relative overflow-hidden bg-white border-b border-gray-200 min-h-[480px] sm:min-h-[520px] lg:min-h-[560px] flex flex-col justify-between">
-    
-    <!-- User Uploaded Panoramic Hero Background (Kalam Logo, Center Gradient, Student & Library) -->
-    <div class="absolute inset-0 bg-cover bg-right md:bg-center pointer-events-none select-none z-0" style="background-image: url('/images/courses-hero-banner.jpg'); background-repeat: no-repeat;"></div>
-    
-    <!-- Mobile Subtle Contrast Overlay (Guarantees readability on small phones) -->
-    <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent md:hidden pointer-events-none z-0"></div>
-
-    <div class="max-w-7xl 2xl:max-w-[1400px] w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10 pb-16 relative z-10 flex-1 flex flex-col justify-center">
+  <section class="w-full bg-white border-b border-gray-200 py-8 sm:py-10 px-4 sm:px-6 lg:px-10">
+    <div class="max-w-7xl 2xl:max-w-[1400px] mx-auto">
       
-      <!-- Container holding Left Scale & Center Content -->
-      <div class="relative w-full flex items-center justify-center">
+      <!-- Top Stream Tabs (Exact Shiksha: MBA, B.TECH, MEDICAL, NURSING, MORE) -->
+      <div class="flex items-center justify-center border-b border-gray-200 overflow-x-auto no-scrollbar gap-3 sm:gap-6 md:gap-10 pb-0">
+        <button type="button" class="stream-tab-btn active pb-3 px-3 sm:px-5 font-black text-xs sm:text-sm md:text-base uppercase tracking-wider text-[#007a87] border-b-2 border-[#007a87] transition-all whitespace-nowrap cursor-pointer" data-stream="mba">
+          MBA
+        </button>
+        <button type="button" class="stream-tab-btn pb-3 px-3 sm:px-5 font-black text-xs sm:text-sm md:text-base uppercase tracking-wider text-gray-700 hover:text-[#007a87] border-b-2 border-transparent transition-all whitespace-nowrap cursor-pointer" data-stream="btech">
+          B.TECH
+        </button>
+        <button type="button" class="stream-tab-btn pb-3 px-3 sm:px-5 font-black text-xs sm:text-sm md:text-base uppercase tracking-wider text-gray-700 hover:text-[#007a87] border-b-2 border-transparent transition-all whitespace-nowrap cursor-pointer" data-stream="medical">
+          MEDICAL
+        </button>
+        <button type="button" class="stream-tab-btn pb-3 px-3 sm:px-5 font-black text-xs sm:text-sm md:text-base uppercase tracking-wider text-gray-700 hover:text-[#007a87] border-b-2 border-transparent transition-all whitespace-nowrap cursor-pointer" data-stream="nursing">
+          NURSING
+        </button>
+        <button type="button" class="stream-tab-btn pb-3 px-3 sm:px-5 font-black text-xs sm:text-sm md:text-base uppercase tracking-wider text-gray-700 hover:text-[#007a87] border-b-2 border-transparent transition-all whitespace-nowrap cursor-pointer" data-stream="more">
+          MORE
+        </button>
+      </div>
+
+      <!-- 7 Feature Cards Grid (4 in Top Row, 3 in Bottom Row) -->
+      <div class="pt-8 sm:pt-10">
         
-        <!-- Left Side: Balance Scale Illustration (Desktop & Tablet) -->
-        <div class="hidden md:block absolute left-0 lg:left-2 bottom-0 lg:bottom-2 pointer-events-none select-none z-10">
-          <svg class="w-32 lg:w-44 xl:w-52 h-auto drop-shadow-xl" viewBox="0 0 280 230" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="134" y="45" width="12" height="155" rx="6" fill="#94a3b8"/>
-            <path d="M95 195 H185 V208 C185 212 181 216 177 216 H103 C99 216 95 212 95 208 Z" fill="#334155"/>
-            <circle cx="140" cy="52" r="10" fill="#1e293b"/>
-            <rect x="25" y="48" width="230" height="8" rx="4" fill="#64748b" transform="rotate(-3 140 52)"/>
-            <g transform="translate(18, 14)">
-              <line x1="35" y1="46" x2="8" y2="96" stroke="#94a3b8" stroke-width="2.5"/>
-              <line x1="35" y1="46" x2="62" y2="96" stroke="#94a3b8" stroke-width="2.5"/>
-              <rect x="4" y="94" width="62" height="7" rx="3.5" fill="#475569"/>
-              <rect x="9" y="101" width="52" height="64" rx="6" fill="#0284c7" filter="drop-shadow(0 3px 6px rgba(0,0,0,0.2))"/>
-              <polygon points="12,117 35,105 58,117" fill="#ffffff"/>
-              <rect x="16" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
-              <rect x="26" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
-              <rect x="36" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
-              <rect x="46" y="121" width="5" height="23" rx="1" fill="#ffffff"/>
-              <rect x="27" y="148" width="14" height="17" rx="2" fill="#bae6fd"/>
-            </g>
-            <g transform="translate(192, 26)">
-              <line x1="35" y1="36" x2="8" y2="86" stroke="#94a3b8" stroke-width="2.5"/>
-              <line x1="35" y1="36" x2="62" y2="86" stroke="#94a3b8" stroke-width="2.5"/>
-              <rect x="4" y="84" width="62" height="7" rx="3.5" fill="#475569"/>
-              <rect x="9" y="91" width="52" height="64" rx="6" fill="#f59e0b" filter="drop-shadow(0 3px 6px rgba(0,0,0,0.2))"/>
-              <polygon points="12,107 35,95 58,107" fill="#ffffff"/>
-              <rect x="16" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
-              <rect x="26" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
-              <rect x="36" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
-              <rect x="46" y="111" width="5" height="23" rx="1" fill="#ffffff"/>
-              <rect x="27" y="138" width="14" height="17" rx="2" fill="#fef3c7"/>
-            </g>
-          </svg>
+        <!-- Row 1: 4 Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 mb-8 sm:mb-10 text-center">
+          
+          <!-- Card 1: EXAMS -->
+          <div class="flex flex-col items-center group cursor-pointer p-4 rounded-xl hover:bg-slate-50 transition-colors">
+            <div class="w-14 h-14 sm:w-16 sm:h-16 mb-3 flex items-center justify-center group-hover:scale-110 transition-transform">
+              <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="14" y="10" width="36" height="46" rx="4" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/>
+                <path d="M24 10 V7 C24 5.5 25.5 4 27 4 H37 C38.5 4 40 5.5 40 7 V10" stroke="#007a87" stroke-width="3" fill="#e2e8f0"/>
+                <circle cx="21" cy="20" r="2" fill="#007a87"/>
+                <line x1="26" y1="20" x2="42" y2="20" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="21" cy="28" r="2" fill="#007a87"/>
+                <line x1="26" y1="28" x2="42" y2="28" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="21" cy="36" r="2" fill="#007a87"/>
+                <line x1="26" y1="36" x2="42" y2="36" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                <path d="M38 48 L46 26 L50 28 L42 50 Z" fill="#f59e0b" stroke="#d97706" stroke-width="1.5"/>
+                <polygon points="38,48 42,50 36,54" fill="#0f766e"/>
+              </svg>
+            </div>
+            <h3 id="card-1-title" class="text-xs sm:text-sm font-black text-[#007a87] uppercase tracking-wide mb-1">
+              MBA EXAMS
+            </h3>
+            <p id="card-1-sub" class="text-xs sm:text-[13px] font-bold text-gray-900 mb-1 leading-snug">
+              50 + MBA exams. Do you know enough about them?
+            </p>
+            <p id="card-1-desc" class="text-[11px] sm:text-xs text-gray-500 leading-relaxed">
+              Know important dates, preparation tips, syllabus and more
+            </p>
+          </div>
+
+          <!-- Card 2: RANKINGS -->
+          <div class="flex flex-col items-center group cursor-pointer p-4 rounded-xl hover:bg-slate-50 transition-colors">
+            <div class="w-14 h-14 sm:w-16 sm:h-16 mb-3 flex items-center justify-center group-hover:scale-110 transition-transform">
+              <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="28" width="14" height="26" rx="2" fill="#94a3b8"/>
+                <rect x="25" y="18" width="14" height="36" rx="2" fill="#007a87"/>
+                <rect x="42" y="34" width="14" height="20" rx="2" fill="#cbd5e1"/>
+                <polygon points="32,8 34,13 39,13 35,16 37,21 32,18 27,21 29,16 25,13 30,13" fill="#f59e0b"/>
+                <circle cx="15" cy="24" r="2" fill="#f59e0b"/>
+                <circle cx="49" cy="30" r="2" fill="#f59e0b"/>
+                <line x1="4" y1="56" x2="60" y2="56" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 id="card-2-title" class="text-xs sm:text-sm font-black text-[#007a87] uppercase tracking-wide mb-1">
+              MBA RANKINGS
+            </h3>
+            <p id="card-2-sub" class="text-xs sm:text-[13px] font-bold text-gray-900 mb-1 leading-snug">
+              Curious to know the top MBA colleges?
+            </p>
+            <p id="card-2-desc" class="text-[11px] sm:text-xs text-gray-500 leading-relaxed">
+              Check out latest college rankings from trusted sources
+            </p>
+          </div>
+
+          <!-- Card 3: CUTOFF & CALL PREDICTOR -->
+          <a href="/cutoff-calculator.html" class="flex flex-col items-center group cursor-pointer p-4 rounded-xl hover:bg-slate-50 transition-colors">
+            <div class="w-14 h-14 sm:w-16 sm:h-16 mb-3 flex items-center justify-center group-hover:scale-110 transition-transform">
+              <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M22 28 C22 20 26 14 32 14 C38 14 42 20 42 28 C42 33 39 36 37 39 H27 C25 36 22 33 22 28 Z" fill="#fef3c7" stroke="#f59e0b" stroke-width="2.5"/>
+                <line x1="32" y1="6" x2="32" y2="10" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="16" y1="14" x2="19" y2="17" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="48" y1="14" x2="45" y2="17" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>
+                <rect x="27" y="40" width="10" height="4" rx="1" fill="#94a3b8"/>
+                <rect x="28" y="45" width="8" height="3" rx="1" fill="#64748b"/>
+                <circle cx="32" cy="27" r="7" fill="#ffffff" stroke="#007a87" stroke-width="1.5"/>
+                <text x="32" y="30" font-size="7" font-weight="bold" fill="#007a87" text-anchor="middle">CUT</text>
+              </svg>
+            </div>
+            <h3 id="card-3-title" class="text-xs sm:text-sm font-black text-[#007a87] uppercase tracking-wide mb-1">
+              CUTOFF PREDICTOR
+            </h3>
+            <p id="card-3-sub" class="text-xs sm:text-[13px] font-bold text-gray-900 mb-1 leading-snug">
+              Know your admission chances in top colleges
+            </p>
+            <p id="card-3-desc" class="text-[11px] sm:text-xs text-gray-500 leading-relaxed">
+              Find your eligibility and chances based on cutoffs
+            </p>
+          </a>
+
+          <!-- Card 4: FIND COLLEGES -->
+          <a href="/colleges.html" class="flex flex-col items-center group cursor-pointer p-4 rounded-xl hover:bg-slate-50 transition-colors">
+            <div class="w-14 h-14 sm:w-16 sm:h-16 mb-3 flex items-center justify-center group-hover:scale-110 transition-transform">
+              <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="12" y="24" width="22" height="26" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+                <rect x="16" y="28" width="4" height="6" fill="#007a87"/>
+                <rect x="24" y="28" width="4" height="6" fill="#007a87"/>
+                <rect x="16" y="38" width="4" height="6" fill="#007a87"/>
+                <rect x="24" y="38" width="4" height="6" fill="#007a87"/>
+                <circle cx="38" cy="30" r="10" fill="#ffffff" stroke="#f59e0b" stroke-width="3"/>
+                <line x1="45" y1="37" x2="54" y2="46" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+                <path d="M35 27 L38 24 L41 27 V33 H35 Z" fill="#007a87"/>
+              </svg>
+            </div>
+            <h3 id="card-4-title" class="text-xs sm:text-sm font-black text-[#007a87] uppercase tracking-wide mb-1">
+              FIND COLLEGES
+            </h3>
+            <p id="card-4-sub" class="text-xs sm:text-[13px] font-bold text-gray-900 mb-1 leading-snug">
+              Want to find the right college for you?
+            </p>
+            <p id="card-4-desc" class="text-[11px] sm:text-xs text-gray-500 leading-relaxed">
+              Find colleges based on location, fees, specialization and more
+            </p>
+          </a>
+
         </div>
 
-
-
-        <!-- Center: Headline + Frosted Dark Box + Comparison Text + Orange Button -->
-        <div class="w-full max-w-2xl mx-auto flex flex-col items-center text-center z-20">
+        <!-- Row 2: 3 Cards (Centered on Desktop) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 max-w-4xl mx-auto text-center">
           
-          <!-- Mobile Balance Scale (Visible on Small Screens) -->
-          <div class="block md:hidden mb-2">
-            <svg class="w-24 h-auto drop-shadow-md select-none mx-auto" viewBox="0 0 280 230" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="134" y="45" width="12" height="155" rx="6" fill="#94a3b8"/>
-              <path d="M95 195 H185 V208 C185 212 181 216 177 216 H103 C99 216 95 212 95 208 Z" fill="#334155"/>
-              <circle cx="140" cy="52" r="10" fill="#1e293b"/>
-              <rect x="25" y="48" width="230" height="8" rx="4" fill="#64748b" transform="rotate(-3 140 52)"/>
-              <g transform="translate(18, 14)">
-                <line x1="35" y1="46" x2="8" y2="96" stroke="#94a3b8" stroke-width="2.5"/>
-                <line x1="35" y1="46" x2="62" y2="96" stroke="#94a3b8" stroke-width="2.5"/>
-                <rect x="4" y="94" width="62" height="7" rx="3.5" fill="#475569"/>
-                <rect x="9" y="101" width="52" height="64" rx="6" fill="#0284c7"/>
-                <polygon points="12,117 35,105 58,117" fill="#ffffff"/>
-              </g>
-              <g transform="translate(192, 26)">
-                <line x1="35" y1="36" x2="8" y2="86" stroke="#94a3b8" stroke-width="2.5"/>
-                <line x1="35" y1="36" x2="62" y2="86" stroke="#94a3b8" stroke-width="2.5"/>
-                <rect x="4" y="84" width="62" height="7" rx="3.5" fill="#475569"/>
-                <rect x="9" y="91" width="52" height="64" rx="6" fill="#f59e0b"/>
-                <polygon points="12,107 35,95 58,107" fill="#ffffff"/>
-              </g>
-            </svg>
-          </div>
-
-          <!-- Main Bold Headline (Exact Shiksha: 2 lines) -->
-          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-gray-900 tracking-tight leading-[1.05] mb-2 sm:mb-3 drop-shadow-xs">
-            Confused in finalizing <br>
-            <span class="text-gray-900">your college?</span>
-          </h1>
-
-          <!-- Frosted Dark Interactive Card (Exact Shiksha Container) -->
-          <div class="w-full bg-[#374151]/95 backdrop-blur-md rounded-xl p-4 sm:p-5 text-white shadow-2xl border border-white/10 mt-1 mb-3">
-            <h2 class="text-sm sm:text-lg font-bold tracking-tight text-white mb-1">
-              Find Colleges, Courses &amp; Exams that are Best for You
-            </h2>
-            
-            <p class="text-[11px] sm:text-xs text-slate-200 font-semibold mb-3">
-              <span class="text-amber-300 font-bold">65+ Partner Colleges</span> • 
-              <span>150+ Courses</span> • 
-              <span>2,500+ Admissions</span> • 
-              <span>15+ Years Trust</span>
-            </p>
-
-            <!-- Search Bar with Orange Button -->
-            <div class="flex items-center w-full bg-white rounded-md overflow-hidden shadow-inner focus-within:ring-2 focus-within:ring-amber-500">
-              <input 
-                type="search" 
-                id="course-search" 
-                placeholder="Search Colleges, Courses, Exams, Questions and Articles" 
-                class="course-search flex-1 px-3.5 py-2.5 sm:py-3 text-xs sm:text-sm text-gray-900 placeholder-gray-400 border-none outline-none focus:outline-none focus:ring-0 bg-transparent"
-                autocomplete="off"
-              />
-              <button 
-                type="button" 
-                id="hero-search-btn"
-                class="bg-[#ff7a00] hover:bg-[#e66a00] active:scale-95 text-white font-bold px-5 sm:px-8 py-2.5 sm:py-3 text-xs sm:text-sm transition-all flex items-center justify-center shrink-0 cursor-pointer shadow-sm"
-              >
-                <span>Search</span>
-              </button>
+          <!-- Card 5: ASK CURRENT STUDENT / COUNSELLOR -->
+          <a href="https://wa.me/916381905987?text=Hello%20Dr.%20Kalam%20Consultancy,%20I%20have%20questions%20regarding%20college%20admissions." target="_blank" rel="noopener noreferrer" class="flex flex-col items-center group cursor-pointer p-4 rounded-xl hover:bg-slate-50 transition-colors">
+            <div class="w-14 h-14 sm:w-16 sm:h-16 mb-3 flex items-center justify-center group-hover:scale-110 transition-transform">
+              <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="30" cy="24" r="9" fill="#fed7aa" stroke="#007a87" stroke-width="2"/>
+                <path d="M18 48 C18 38 23 35 30 35 C37 35 42 38 42 48" fill="#e2e8f0" stroke="#007a87" stroke-width="2"/>
+                <path d="M38 8 C38 4 48 4 48 8 C48 11 44 12 44 15 V17" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="44" cy="21" r="1.5" fill="#f59e0b"/>
+                <path d="M35 14 C35 7 42 3 50 3 C57 3 62 8 62 14 C62 18 59 22 54 24 L55 28 L49 25 C47 25 45 25 44 25" stroke="#f59e0b" stroke-width="1.5" fill="#fffbeb"/>
+                <text x="49" y="17" font-size="11" font-weight="bold" fill="#ea580c" text-anchor="middle">?</text>
+              </svg>
             </div>
+            <h3 id="card-5-title" class="text-xs sm:text-sm font-black text-[#007a87] uppercase tracking-wide mb-1">
+              ASK SENIOR COUNSELLOR
+            </h3>
+            <p id="card-5-sub" class="text-xs sm:text-[13px] font-bold text-gray-900 mb-1 leading-snug">
+              Have college specific questions?
+            </p>
+            <p id="card-5-desc" class="text-[11px] sm:text-xs text-gray-500 leading-relaxed">
+              Get direct guidance from Dr. Kalam admission counsellors
+            </p>
+          </a>
+
+          <!-- Card 6: ALUMNI SALARY DATA -->
+          <div class="flex flex-col items-center group cursor-pointer p-4 rounded-xl hover:bg-slate-50 transition-colors">
+            <div class="w-14 h-14 sm:w-16 sm:h-16 mb-3 flex items-center justify-center group-hover:scale-110 transition-transform">
+              <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="14" y="12" width="36" height="26" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+                <line x1="20" y1="32" x2="44" y2="32" stroke="#cbd5e1" stroke-width="1.5"/>
+                <rect x="22" y="26" width="3" height="6" fill="#94a3b8"/>
+                <rect x="28" y="22" width="3" height="10" fill="#007a87"/>
+                <rect x="34" y="18" width="3" height="14" fill="#007a87"/>
+                <rect x="40" y="14" width="3" height="18" fill="#f59e0b"/>
+                <polyline points="23,25 29,21 35,17 41,13" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+                <line x1="32" y1="38" x2="20" y2="54" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="32" y1="38" x2="44" y2="54" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="32" y1="38" x2="32" y2="52" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 id="card-6-title" class="text-xs sm:text-sm font-black text-[#007a87] uppercase tracking-wide mb-1">
+              ALUMNI SALARY DATA
+            </h3>
+            <p id="card-6-sub" class="text-xs sm:text-[13px] font-bold text-gray-900 mb-1 leading-snug">
+              Wondering about your career journey?
+            </p>
+            <p id="card-6-desc" class="text-[11px] sm:text-xs text-gray-500 leading-relaxed">
+              Check out company, role and salary packages of top alumni
+            </p>
           </div>
 
-          <!-- "Compare them on fees, placements & rankings" (Exact Shiksha Text) -->
-          <p class="text-sm sm:text-base lg:text-lg font-bold text-gray-900 tracking-tight mt-1 mb-3">
-            Compare them on <span class="text-[#00695c] font-extrabold underline decoration-teal-400 decoration-2">fees, placements &amp; rankings</span>
-          </p>
-
-          <!-- Orange CTA Button: "Compare colleges!" (Exact Shiksha Orange Button) -->
-          <div class="flex flex-col items-center">
-            <a 
-              href="https://wa.me/916381905987?text=Hello%20Dr.%20Kalam%20Consultancy,%20I%20am%20confused%20in%20finalizing%20my%20college%20and%20course.%20Please%20guide%20me!" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              class="bg-gradient-to-r from-[#ff8800] to-[#ff6f00] hover:from-[#f07b00] hover:to-[#e65a00] text-white font-black px-8 sm:px-12 py-3 sm:py-3.5 rounded-lg text-base sm:text-lg shadow-xl hover:shadow-orange-500/30 hover:scale-105 active:scale-95 transition-all inline-flex items-center gap-2"
-            >
-              <span>Compare colleges!</span>
-            </a>
-          </div>
+          <!-- Card 7: COMPARE COLLEGES -->
+          <a href="https://wa.me/916381905987?text=Hello%20Dr.%20Kalam%20Consultancy,%20I%20want%20to%20compare%20colleges%20for%20admission." target="_blank" rel="noopener noreferrer" class="flex flex-col items-center group cursor-pointer p-4 rounded-xl hover:bg-slate-50 transition-colors">
+            <div class="w-14 h-14 sm:w-16 sm:h-16 mb-3 flex items-center justify-center group-hover:scale-110 transition-transform">
+              <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="16" y1="52" x2="48" y2="52" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+                <rect x="30" y="20" width="4" height="32" fill="#64748b"/>
+                <circle cx="32" cy="18" r="4" fill="#334155"/>
+                <line x1="12" y1="20" x2="52" y2="20" stroke="#007a87" stroke-width="2.5"/>
+                <line x1="14" y1="20" x2="10" y2="34" stroke="#94a3b8" stroke-width="1.5"/>
+                <line x1="14" y1="20" x2="18" y2="34" stroke="#94a3b8" stroke-width="1.5"/>
+                <path d="M8 34 C8 37 20 37 20 34 Z" fill="#007a87"/>
+                <line x1="50" y1="20" x2="46" y2="34" stroke="#94a3b8" stroke-width="1.5"/>
+                <line x1="50" y1="20" x2="54" y2="34" stroke="#94a3b8" stroke-width="1.5"/>
+                <path d="M44 34 C44 37 56 37 56 34 Z" fill="#f59e0b"/>
+              </svg>
+            </div>
+            <h3 id="card-7-title" class="text-xs sm:text-sm font-black text-[#007a87] uppercase tracking-wide mb-1">
+              COMPARE COLLEGES
+            </h3>
+            <p id="card-7-sub" class="text-xs sm:text-[13px] font-bold text-gray-900 mb-1 leading-snug">
+              You always have options. Did you choose the right one?
+            </p>
+            <p id="card-7-desc" class="text-[11px] sm:text-xs text-gray-500 leading-relaxed">
+              Compare colleges based on fees, ranking, hostel, infrastructure and more
+            </p>
+          </a>
 
         </div>
 
       </div>
 
     </div>
-
-    <!-- Bottom Dark Gradient Fade Overlay (Exact Shiksha Transition) -->
-    <div class="w-full h-12 bg-gradient-to-t from-black/50 via-black/20 to-transparent pointer-events-none -mt-12 relative z-10"></div>
   </section>
 
   <!-- ========================================== -->
@@ -1686,6 +1763,78 @@
     });
 
     applyCourseFilters();
+
+    // Stream Tabs Dynamic Content Switcher (Shiksha style)
+    const streamData = {
+      mba: {
+        c1: ["MBA EXAMS", "50 + MBA exams. Do you know enough about them?", "Know important dates, preparation tips, syllabus and more"],
+        c2: ["MBA RANKINGS", "Curious to know the top MBA colleges?", "Check out latest college rankings from trusted sources"],
+        c3: ["CUTOFF PREDICTOR", "Know your admission chances in top colleges", "Find your eligibility and chances based on cutoffs"],
+        c4: ["FIND MBA COLLEGES", "Want to find the right MBA college for you?", "Find colleges based on location, fees, specialization and more"],
+        c5: ["ASK SENIOR COUNSELLOR", "Have college specific questions?", "Get direct guidance from Dr. Kalam admission counsellors"],
+        c6: ["ALUMNI SALARY DATA", "Wondering about your career journey post-MBA?", "Check out company, role and salary packages of top alumni"],
+        c7: ["COMPARE COLLEGES", "You always have options. Did you choose the right one?", "Compare colleges based on fees, ranking, hostel and placements"]
+      },
+      btech: {
+        c1: ["TNEA & B.TECH EXAMS", "Engineering entrance & counseling dates. Do you know enough?", "Know TNEA schedules, Anna University counseling tips and syllabus"],
+        c2: ["B.TECH RANKINGS", "Curious to know the top engineering colleges?", "Check out NIRF & NAAC top ranked engineering colleges in Tamil Nadu"],
+        c3: ["TNEA CUTOFF PREDICTOR", "Calculate your 12th cutoff for engineering seats", "Find your branch eligibility across top autonomous colleges"],
+        c4: ["FIND B.TECH COLLEGES", "Want to find the best engineering college for your cutoff?", "Explore 65+ partner institutions across Coimbatore, Chennai & Trichy"],
+        c5: ["ASK ENGINEERING COUNSELLOR", "Confused between CSE, AI/DS, IT, ECE or Mechanical?", "Get 1-on-1 personalized guidance from senior technical counsellors"],
+        c6: ["PLACEMENT & SALARY PACKAGES", "Wondering about campus placements & highest CTC?", "Check out hiring statistics, product vs service companies and salaries"],
+        c7: ["COMPARE COLLEGES", "Compare engineering colleges by fees, autonomous status & hostel", "Make informed choices with verified infrastructure and lab details"]
+      },
+      medical: {
+        c1: ["NEET & MEDICAL ADMISSIONS", "NEET UG qualifying cutoffs & counseling updates", "Know state quota vs management quota seat availability"],
+        c2: ["MEDICAL COLLEGE RANKINGS", "Curious to know the top private medical & deemed universities?", "Explore accredited medical colleges across South India"],
+        c3: ["NEET CUTOFF PREDICTOR", "Predict your MBBS / BDS / AYUSH admission chances", "Get transparent guidance on qualifying marks and fee structures"],
+        c4: ["FIND MEDICAL COLLEGES", "Find MBBS, BDS, BHMS, BAMS & BSMS institutions", "Compare teaching hospitals, bed capacity and clinical exposure"],
+        c5: ["ASK MEDICAL COUNSELLOR", "Have queries regarding medical seat allotment?", "Get direct admission counseling from certified educational advisors"],
+        c6: ["STIPEND & CLINICAL EXPOSURE", "Learn about intern stipends & PG residency track record", "Review patient flow, hospital facilities and accreditation"],
+        c7: ["COMPARE COLLEGES", "Compare medical colleges based on fee structure, labs and hospital", "Transparent guidance without hidden fees or surprises"]
+      },
+      nursing: {
+        c1: ["NURSING & ALLIED ADMISSIONS", "B.Sc Nursing, B.Pharm & Allied Health counseling", "Direct merit and management quota admission guidelines"],
+        c2: ["NURSING COLLEGE RANKINGS", "Explore top INC & TNC approved nursing colleges", "Check out premier multi-speciality hospital-attached colleges"],
+        c3: ["HEALTHCARE ELIGIBILITY", "Find your eligibility for nursing & pharmacy degrees", "Guidance based on +2 physics, chemistry, biology cutoffs"],
+        c4: ["FIND NURSING COLLEGES", "Locate premier nursing & paramedical colleges", "Institutions across Coimbatore, Chennai, Trichy and Bangalore"],
+        c5: ["TALK TO HEALTH COUNSELLOR", "Guidance on clinical training, hospital tie-ups & global scope", "Direct answers from Dr. Kalam healthcare education team"],
+        c6: ["HOSPITAL PLACEMENT & SALARY", "100% placement assurance in corporate & government hospitals", "High demand in UK, Ireland, Middle East and across India"],
+        c7: ["COMPARE COLLEGES", "Compare nursing colleges by hospital beds, labs and fees", "Select the right college for your healthcare career"]
+      },
+      more: {
+        c1: ["ARTS, SCIENCE & DIPLOMA", "Explore 150+ UG & PG degrees across Tamil Nadu", "Direct admission support for Arts, Commerce, Science, Law & Agri"],
+        c2: ["TOP ACCREDITED COLLEGES", "A++ NAAC grade autonomous institutions", "Explore university affiliated colleges in top student cities"],
+        c3: ["DIRECT ADMISSION ELIGIBILITY", "Instant seat booking with official transparent fee charts", "Guidance for school completion students & diploma lateral entries"],
+        c4: ["FIND COLLEGES & COURSES", "Browse B.Com, B.Sc, BBA, BCA, BA LLB & Agriculture", "Search by city, budget, hostel and transport facilities"],
+        c5: ["ASK CAREER COUNSELLOR", "Free career aptitude & pathway guidance", "Personalized counseling tailored to your marks and interests"],
+        c6: ["CAMPUS RECRUITMENT DATA", "Review alumni placements in IT, BFSI, FMCG & core industries", "Career guidance that guarantees career progression"],
+        c7: ["COMPARE COLLEGES", "Compare colleges by accreditation, campus life and fees", "Make the smartest choice with Dr. Kalam Consultancy"]
+      }
+    };
+
+    const tabBtns = document.querySelectorAll('.stream-tab-btn');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => {
+          b.classList.remove('active', 'text-[#007a87]', 'border-[#007a87]');
+          b.classList.add('text-gray-700', 'border-transparent');
+        });
+        btn.classList.add('active', 'text-[#007a87]', 'border-[#007a87]');
+        btn.classList.remove('text-gray-700', 'border-transparent');
+        const stream = btn.dataset.stream;
+        const data = streamData[stream];
+        if (!data) return;
+        for (let i = 1; i <= 7; i++) {
+          const t = document.getElementById(`card-${i}-title`);
+          const s = document.getElementById(`card-${i}-sub`);
+          const d = document.getElementById(`card-${i}-desc`);
+          if (t && data[`c${i}`]) t.textContent = data[`c${i}`][0];
+          if (s && data[`c${i}`]) s.textContent = data[`c${i}`][1];
+          if (d && data[`c${i}`]) d.textContent = data[`c${i}`][2];
+        }
+      });
+    });
   })();
 </script>
 <script src="/popup-form.js"></script>

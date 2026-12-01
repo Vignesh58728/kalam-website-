@@ -330,7 +330,7 @@
     setTimeout(openModal, 7000);
   }
 
-  const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzrnlG1n-6iCv3AmPBCaminJ9FVN-jBHazuaReZajuWMzS7edgQrGGiIRHpk7mOaRDT/exec';
+  const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyQBZ2RPYFauiaMFOE-uOB2NL6aig-9oHzLweOcyGxpXeq4WkEL9KUt2_bcsXgjUlf70w/exec';
 
   // Form submission handling (submit to Google Apps Script, no automatic WhatsApp redirect)
   form?.addEventListener('submit', async (e) => {

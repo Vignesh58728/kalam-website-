@@ -310,7 +310,7 @@
       <nav class="hidden md:flex items-center gap-7 lg:gap-8 font-medium text-[15px]">
         <a href="/index.html" class="text-neutral-heading/80 hover:text-brand-blue transition-colors duration-150 py-1">Home</a>
         <a href="/about.html" class="text-neutral-heading/80 hover:text-brand-blue transition-colors duration-150 py-1">About Us</a>
-        <!-- Locked: <a href="/courses.html" class="relative text-neutral-heading font-semibold hover:text-brand-blue transition-colors duration-150 py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2.5px] after:bg-[#f59e0b] after:rounded-full">Courses</a> -->
+        <a href="/courses.html" class="relative text-neutral-heading font-semibold hover:text-brand-blue transition-colors duration-150 py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2.5px] after:bg-[#f59e0b] after:rounded-full">Courses</a>
         <a href="/colleges.html" class="text-neutral-heading/80 hover:text-brand-blue transition-colors duration-150 py-1">Colleges</a>
         <a href="/contact.html" class="text-neutral-heading/80 hover:text-brand-blue transition-colors duration-150 py-1">Contact Us</a>
       </nav>
@@ -339,7 +339,7 @@
   <div id="home-mobile-menu" class="hidden md:hidden border-t border-gray-100 bg-white px-5 py-4 space-y-1.5 shadow-xl transition-all duration-200">
     <a href="/index.html" class="block font-medium text-neutral-heading hover:text-brand-blue hover:bg-gray-50 py-2 px-3.5 rounded-lg transition">Home</a>
     <a href="/about.html" class="block font-medium text-neutral-heading hover:text-brand-blue hover:bg-gray-50 py-2 px-3.5 rounded-lg transition">About Us</a>
-    <!-- Locked: <a href="/courses.html" class="block font-bold text-brand-blue bg-blue-50/70 py-2 px-3.5 rounded-lg transition">Courses</a> -->
+    <a href="/courses.html" class="block font-bold text-brand-blue bg-blue-50/70 py-2 px-3.5 rounded-lg transition">Courses</a>
     <a href="/colleges.html" class="block font-medium text-neutral-heading hover:text-brand-blue hover:bg-gray-50 py-2 px-3.5 rounded-lg transition">Colleges</a>
     <a href="/contact.html" class="block font-medium text-neutral-heading hover:text-brand-blue hover:bg-gray-50 py-2 px-3.5 rounded-lg transition">Contact Us</a>
     <div class="pt-3 mt-1 border-t border-gray-100 flex items-center gap-2.5">
@@ -506,6 +506,112 @@
 
     <!-- Bottom Dark Gradient Fade Overlay (Exact Shiksha Transition) -->
     <div class="w-full h-12 bg-gradient-to-t from-black/50 via-black/20 to-transparent pointer-events-none -mt-12 relative z-10"></div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- FEATURED COLLEGES STRIP (SHIKSHA STYLE)    -->
+  <!-- ========================================== -->
+  <section class="w-full bg-gray-100/90 border-b border-gray-200 py-3 px-3 sm:px-6 lg:px-10">
+    <div class="max-w-7xl 2xl:max-w-[1400px] mx-auto flex items-stretch gap-2 sm:gap-3">
+      
+      <!-- Vertical FEATURED Badge -->
+      <div class="bg-white border border-gray-200 rounded-md px-1.5 py-2 flex items-center justify-center shrink-0 shadow-2xs">
+        <span class="text-[10px] font-bold tracking-widest text-gray-500 uppercase" style="writing-mode: vertical-rl; transform: rotate(180deg);">Featured</span>
+      </div>
+
+      <!-- 4 Featured College Cards -->
+      <div class="flex-1 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
+        
+        <!-- Card 1: PSG College of Technology -->
+        <div class="bg-white border border-gray-200 rounded-md overflow-hidden shadow-2xs hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div class="p-3 flex items-start gap-2.5">
+            <img src="/images/logos/psg.png" alt="PSG College of Technology" class="w-11 h-11 object-contain shrink-0 rounded border border-gray-100 p-0.5 bg-white">
+            <div class="min-w-0 flex-1">
+              <h3 class="text-[11px] sm:text-xs font-extrabold text-[#1a4e8a] uppercase leading-tight line-clamp-2">
+                PSG College of Technology
+              </h3>
+              <div class="flex items-center justify-between mt-1.5 gap-2">
+                <span class="text-[10.5px] text-gray-500 flex items-center gap-0.5 truncate">
+                  <svg class="w-3 h-3 text-gray-400 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7.58 2 4 5.58 4 10c0 5.25 6.4 11.4 7.35 12.28a.95.95 0 001.3 0C13.6 21.4 20 15.25 20 10c0-4.42-3.58-8-8-8zm0 11.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4z"/></svg>
+                  Coimbatore
+                </span>
+                <a href="/colleges.html" class="text-[10.5px] text-gray-600 hover:text-brand-blue underline shrink-0">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#001d4a] text-white text-[10px] font-semibold px-3 py-1.5 text-center truncate">
+            NAAC 'A++' Grade | Top Autonomous Engineering College
+          </div>
+        </div>
+
+        <!-- Card 2: VIT Vellore -->
+        <div class="bg-white border border-gray-200 rounded-md overflow-hidden shadow-2xs hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div class="p-3 flex items-start gap-2.5">
+            <img src="/images/logos/vit.png" alt="VIT Vellore" class="w-11 h-11 object-contain shrink-0 rounded border border-gray-100 p-0.5 bg-white">
+            <div class="min-w-0 flex-1">
+              <h3 class="text-[11px] sm:text-xs font-extrabold text-[#1a4e8a] uppercase leading-tight line-clamp-2">
+                VIT - Vellore Institute of Technology
+              </h3>
+              <div class="flex items-center justify-between mt-1.5 gap-2">
+                <span class="text-[10.5px] text-gray-500 flex items-center gap-0.5 truncate">
+                  <svg class="w-3 h-3 text-gray-400 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7.58 2 4 5.58 4 10c0 5.25 6.4 11.4 7.35 12.28a.95.95 0 001.3 0C13.6 21.4 20 15.25 20 10c0-4.42-3.58-8-8-8zm0 11.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4z"/></svg>
+                  Vellore
+                </span>
+                <a href="/colleges.html" class="text-[10.5px] text-gray-600 hover:text-brand-blue underline shrink-0">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#001d4a] text-white text-[10px] font-semibold px-3 py-1.5 text-center truncate">
+            NIRF Top Ranked Deemed University | Admissions Open
+          </div>
+        </div>
+
+        <!-- Card 3: SRM Institute -->
+        <div class="bg-white border border-gray-200 rounded-md overflow-hidden shadow-2xs hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div class="p-3 flex items-start gap-2.5">
+            <img src="/images/logos/srm.png" alt="SRM Institute of Science & Technology" class="w-11 h-11 object-contain shrink-0 rounded border border-gray-100 p-0.5 bg-white">
+            <div class="min-w-0 flex-1">
+              <h3 class="text-[11px] sm:text-xs font-extrabold text-[#1a4e8a] uppercase leading-tight line-clamp-2">
+                SRM Institute of Science &amp; Tech
+              </h3>
+              <div class="flex items-center justify-between mt-1.5 gap-2">
+                <span class="text-[10.5px] text-gray-500 flex items-center gap-0.5 truncate">
+                  <svg class="w-3 h-3 text-gray-400 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7.58 2 4 5.58 4 10c0 5.25 6.4 11.4 7.35 12.28a.95.95 0 001.3 0C13.6 21.4 20 15.25 20 10c0-4.42-3.58-8-8-8zm0 11.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4z"/></svg>
+                  Chennai
+                </span>
+                <a href="/colleges.html" class="text-[10.5px] text-gray-600 hover:text-brand-blue underline shrink-0">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#001d4a] text-white text-[10px] font-semibold px-3 py-1.5 text-center truncate">
+            NAAC 'A++' Accredited | Engineering, Medical &amp; MBA
+          </div>
+        </div>
+
+        <!-- Card 4: Amrita Vishwa Vidyapeetham -->
+        <div class="bg-white border border-gray-200 rounded-md overflow-hidden shadow-2xs hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div class="p-3 flex items-start gap-2.5">
+            <img src="/images/logos/amrita.png" alt="Amrita Vishwa Vidyapeetham" class="w-11 h-11 object-contain shrink-0 rounded border border-gray-100 p-0.5 bg-white">
+            <div class="min-w-0 flex-1">
+              <h3 class="text-[11px] sm:text-xs font-extrabold text-[#1a4e8a] uppercase leading-tight line-clamp-2">
+                Amrita Vishwa Vidyapeetham
+              </h3>
+              <div class="flex items-center justify-between mt-1.5 gap-2">
+                <span class="text-[10.5px] text-gray-500 flex items-center gap-0.5 truncate">
+                  <svg class="w-3 h-3 text-gray-400 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7.58 2 4 5.58 4 10c0 5.25 6.4 11.4 7.35 12.28a.95.95 0 001.3 0C13.6 21.4 20 15.25 20 10c0-4.42-3.58-8-8-8zm0 11.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4z"/></svg>
+                  Coimbatore
+                </span>
+                <a href="/colleges.html" class="text-[10.5px] text-gray-600 hover:text-brand-blue underline shrink-0">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#001d4a] text-white text-[10px] font-semibold px-3 py-1.5 text-center truncate">
+            Ranked Among Top 10 Private Universities in India
+          </div>
+        </div>
+
+      </div>
+    </div>
   </section>
 
   <!-- ========================================== -->
@@ -764,75 +870,235 @@
   </section>
 
   <!-- ========================================== -->
-  <!-- LATEST NEWS & ARTICLES (LIVE FEED HUB)     -->
+  <!-- LATEST NEWS & ARTICLES (2-COL SHIKSHA HUB) -->
   <!-- ========================================== -->
-  <section id="latest-news-section" class="w-full py-10 sm:py-14 px-4 sm:px-6 lg:px-10 max-w-7xl 2xl:max-w-[1400px] mx-auto">
-    
-    <!-- Section Header with LIVE Pulsing Badge -->
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 pb-4 border-b border-gray-200">
-      <div>
-        <div class="flex items-center gap-2.5 mb-2">
-          <span class="relative flex h-3 w-3">
-            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
-            <span class="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
-          </span>
-          <span class="text-xs font-black uppercase tracking-wider text-red-600">LIVE EDUCATION UPDATES</span>
-        </div>
-        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-900 tracking-tight">
+  <section id="latest-news-section" class="w-full bg-gray-50/70 border-y border-gray-200 py-10 sm:py-12 px-4 sm:px-6 lg:px-10">
+    <div class="max-w-7xl 2xl:max-w-[1400px] mx-auto">
+      
+      <!-- Header + Filter Tabs -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+        <h2 class="text-xl sm:text-2xl font-black text-gray-900 tracking-tight">
           Latest News &amp; Articles
         </h2>
-        <p class="text-xs sm:text-sm text-gray-500 mt-1">
-          Real-time counseling alerts, exam dates, syllabus changes and college admission notifications in Tamil Nadu &amp; India.
-        </p>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <div id="news-filter-tabs" class="inline-flex p-1 bg-white border border-gray-200 rounded-lg overflow-x-auto no-scrollbar">
+            <button type="button" class="news-tab-btn active px-3 py-1 text-xs font-bold rounded-md bg-[#007a87] text-white transition-all cursor-pointer whitespace-nowrap" data-filter="all">All Updates</button>
+            <button type="button" class="news-tab-btn px-3 py-1 text-xs font-bold rounded-md text-gray-600 hover:text-gray-900 transition-all cursor-pointer whitespace-nowrap" data-filter="engineering">Engineering &amp; TNEA</button>
+            <button type="button" class="news-tab-btn px-3 py-1 text-xs font-bold rounded-md text-gray-600 hover:text-gray-900 transition-all cursor-pointer whitespace-nowrap" data-filter="medical">Medical &amp; NEET</button>
+            <button type="button" class="news-tab-btn px-3 py-1 text-xs font-bold rounded-md text-gray-600 hover:text-gray-900 transition-all cursor-pointer whitespace-nowrap" data-filter="kalam">Dr. Kalam Alerts</button>
+          </div>
+          <button type="button" id="refresh-news-btn" title="Refresh Live News" class="p-1.5 text-gray-500 hover:text-[#007a87] bg-white border border-gray-200 rounded-lg transition-all cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+          </button>
+        </div>
       </div>
 
-      <!-- Category Filter Tabs + Refresh Button -->
-      <div class="flex flex-wrap items-center gap-2">
-        <div id="news-filter-tabs" class="inline-flex p-1 bg-gray-100 rounded-xl overflow-x-auto no-scrollbar">
-          <button type="button" class="news-tab-btn active px-3.5 py-1.5 text-xs font-bold rounded-lg bg-white text-gray-900 shadow-xs transition-all cursor-pointer whitespace-nowrap" data-filter="all">All Updates</button>
-          <button type="button" class="news-tab-btn px-3.5 py-1.5 text-xs font-bold rounded-lg text-gray-600 hover:text-gray-900 transition-all cursor-pointer whitespace-nowrap" data-filter="engineering">Engineering &amp; TNEA</button>
-          <button type="button" class="news-tab-btn px-3.5 py-1.5 text-xs font-bold rounded-lg text-gray-600 hover:text-gray-900 transition-all cursor-pointer whitespace-nowrap" data-filter="medical">Medical &amp; NEET</button>
-          <button type="button" class="news-tab-btn px-3.5 py-1.5 text-xs font-bold rounded-lg text-gray-600 hover:text-gray-900 transition-all cursor-pointer whitespace-nowrap" data-filter="kalam">Dr. Kalam Alerts</button>
+      <!-- 2-Column Compact News List -->
+      <div id="live-news-grid" class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+        <div class="col-span-full py-10 text-center text-gray-400 text-xs font-semibold">
+          Fetching latest live education updates...
         </div>
-        <button type="button" id="refresh-news-btn" title="Refresh Live News" class="p-2 text-gray-500 hover:text-brand-blue bg-gray-100 hover:bg-gray-200 rounded-xl transition-all cursor-pointer">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+      </div>
+
+      <!-- View All Updates Button (Exact Shiksha Style) -->
+      <div class="mt-8 text-center">
+        <button type="button" id="view-all-updates-btn" class="inline-flex items-center gap-1.5 px-6 py-2 rounded-md border border-[#007a87] text-[#007a87] hover:bg-[#007a87] hover:text-white font-bold text-xs sm:text-sm transition-colors cursor-pointer bg-white">
+          <span>View All Updates</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
         </button>
       </div>
-    </div>
 
-    <!-- Live News Cards Grid -->
-    <div id="live-news-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
-      <!-- Loading Skeleton will be replaced dynamically -->
-      <div class="col-span-full py-12 flex flex-col items-center justify-center text-gray-400">
-        <svg class="animate-spin h-8 w-8 text-brand-blue mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-          <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-          <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
-        </svg>
-        <p class="text-xs sm:text-sm font-semibold">Fetching latest live education news...</p>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- SHORT VIDEOS SECTION (SHIKSHA STYLE)       -->
+  <!-- ========================================== -->
+  <section class="w-full bg-white border-b border-gray-200 py-10 sm:py-12 px-4 sm:px-6 lg:px-10">
+    <div class="max-w-7xl 2xl:max-w-[1400px] mx-auto">
+      <h2 class="text-xl sm:text-2xl font-black text-gray-900 tracking-tight mb-5">
+        Learn more about Colleges and Exams in these short Videos
+      </h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        
+        <!-- Left: Active Video Preview / Player (8 cols) -->
+        <div class="lg:col-span-8">
+          <div id="main-video-container" class="relative w-full aspect-video rounded-lg overflow-hidden bg-slate-900 shadow-md group">
+            <img id="main-video-poster" src="/images/course-be-banner.jpg" alt="TNEA Engineering Counseling Guide 2026" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-black/40"></div>
+            
+            <!-- Top Label -->
+            <div class="absolute top-3 left-3 flex items-center gap-2 bg-black/60 backdrop-blur-xs text-white text-xs font-bold px-3 py-1.5 rounded-full">
+              <img src="/images/kalam-emblem.jpg" alt="Kalam" class="w-5 h-5 rounded-full object-cover">
+              <span id="main-video-badge">Dr. Kalam Admission Guide 2026</span>
+            </div>
+
+            <!-- Center YouTube Play Button -->
+            <a id="main-video-play-link" href="https://wa.me/916381905987?text=Hello%20Dr.%20Kalam%20Consultancy,%20I%20want%20counseling%20guidance%20video%20details." target="_blank" rel="noopener noreferrer" class="absolute inset-0 flex items-center justify-center" aria-label="Watch Guidance">
+              <div class="w-16 h-11 bg-[#ff0000] hover:bg-[#cc0000] rounded-xl flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform">
+                <svg class="w-7 h-7 text-white ml-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+            </a>
+
+            <!-- Bottom Overlay Title -->
+            <div class="absolute bottom-4 left-4 right-4 text-white pointer-events-none">
+              <p class="text-xs sm:text-sm font-bold text-amber-300 uppercase tracking-wider mb-1">Watch Counseling Briefing</p>
+              <h3 id="main-video-overlay-title" class="text-lg sm:text-2xl lg:text-3xl font-black leading-tight drop-shadow-md">
+                Top Things to Know Before Choosing Engineering Colleges in 2026
+              </h3>
+            </div>
+          </div>
+
+          <div class="mt-3">
+            <h3 id="main-video-title" class="text-sm sm:text-base font-bold text-gray-900">
+              Top Things to Know Before Choosing Engineering Colleges in 2026
+            </h3>
+            <p id="main-video-meta" class="text-xs text-gray-500 mt-0.5">
+              Dr. Kalam Guidance • 12.4K Views • 2026 Admissions
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Watch Next Videos Playlist (4 cols) -->
+        <div class="lg:col-span-4 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-2xs">
+          <div class="px-4 py-3 border-b border-gray-200 bg-gray-50">
+            <h3 class="text-xs sm:text-sm font-bold text-gray-800">Watch Next Videos</h3>
+          </div>
+          <div id="video-playlist" class="divide-y divide-gray-100">
+            <button type="button" class="video-playlist-item active w-full text-left p-3 flex items-start gap-3 bg-[#e6f4f1] hover:bg-[#e6f4f1] transition-colors cursor-pointer" data-video-idx="0">
+              <img src="/images/course-be-banner.jpg" alt="Engineering Counseling" class="w-24 h-14 object-cover rounded shrink-0">
+              <div class="min-w-0">
+                <p class="text-xs font-bold text-gray-900 line-clamp-2 leading-snug">Top Things to Know Before Choosing Engineering Colleges in 2026</p>
+                <p class="text-[10.5px] text-gray-500 mt-1">12.4K Views • TNEA 2026</p>
+              </div>
+            </button>
+            <button type="button" class="video-playlist-item w-full text-left p-3 flex items-start gap-3 hover:bg-gray-50 transition-colors cursor-pointer" data-video-idx="1">
+              <img src="/images/course-medical-banner.jpg" alt="MBBS & NEET Guidance" class="w-24 h-14 object-cover rounded shrink-0">
+              <div class="min-w-0">
+                <p class="text-xs font-bold text-gray-900 line-clamp-2 leading-snug">NEET UG Cutoff &amp; MBBS / BDS Seat Allotment Explained</p>
+                <p class="text-[10.5px] text-gray-500 mt-1">18.2K Views • Medical 2026</p>
+              </div>
+            </button>
+            <button type="button" class="video-playlist-item w-full text-left p-3 flex items-start gap-3 hover:bg-gray-50 transition-colors cursor-pointer" data-video-idx="2">
+              <img src="/images/course-nursing-banner.jpg" alt="B.Sc Nursing Career" class="w-24 h-14 object-cover rounded shrink-0">
+              <div class="min-w-0">
+                <p class="text-xs font-bold text-gray-900 line-clamp-2 leading-snug">Why Students Are Choosing B.Sc Nursing &amp; Allied Health Sciences</p>
+                <p class="text-[10.5px] text-gray-500 mt-1">9.8K Views • Healthcare</p>
+              </div>
+            </button>
+            <button type="button" class="video-playlist-item w-full text-left p-3 flex items-start gap-3 hover:bg-gray-50 transition-colors cursor-pointer" data-video-idx="3">
+              <img src="/images/course-arts-science-banner.jpg" alt="Arts and Science" class="w-24 h-14 object-cover rounded shrink-0">
+              <div class="min-w-0">
+                <p class="text-xs font-bold text-gray-900 line-clamp-2 leading-snug">Direct Merit Admission in Top Autonomous Arts &amp; Science Colleges</p>
+                <p class="text-[10.5px] text-gray-500 mt-1">7.5K Views • UG Degrees</p>
+              </div>
+            </button>
+          </div>
+        </div>
+
       </div>
     </div>
+  </section>
 
-    <!-- Bottom Notice for Dr. Kalam WhatsApp Admission Helpdesk -->
-    <div class="mt-10 p-5 rounded-2xl bg-blue-50/70 border border-blue-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-      <div class="flex items-center gap-3.5">
-        <div class="w-10 h-10 rounded-full bg-brand-blue/10 text-brand-blue flex items-center justify-center shrink-0">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-        </div>
-        <div>
-          <h4 class="text-xs sm:text-sm font-bold text-gray-900">Have questions about these counseling dates or admission notices?</h4>
-          <p class="text-[11px] sm:text-xs text-gray-600">Our senior counsellors provide free verification of cutoff, eligibility and direct admission guidelines.</p>
-        </div>
+  <!-- ========================================== -->
+  <!-- TOP BOARDS IN INDIA / TAMIL NADU           -->
+  <!-- ========================================== -->
+  <section class="w-full bg-gray-50/70 border-b border-gray-200 py-8 sm:py-10 px-4 sm:px-6 lg:px-10">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-lg sm:text-xl font-black text-gray-900 tracking-tight mb-5 text-center sm:text-left">
+        Top Boards &amp; Entrance Exams
+      </h2>
+      <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+        <a href="/cutoff-calculator.html" class="px-4 py-1.5 rounded-full bg-white border border-gray-200 hover:border-[#007a87] text-xs font-semibold text-gray-700 hover:text-[#007a87] shadow-2xs transition-colors">TN State Board 12th</a>
+        <a href="/cutoff-calculator.html" class="px-4 py-1.5 rounded-full bg-white border border-gray-200 hover:border-[#007a87] text-xs font-semibold text-gray-700 hover:text-[#007a87] shadow-2xs transition-colors">CBSE 12th</a>
+        <a href="/cutoff-calculator.html" class="px-4 py-1.5 rounded-full bg-white border border-gray-200 hover:border-[#007a87] text-xs font-semibold text-gray-700 hover:text-[#007a87] shadow-2xs transition-colors">ICSE / ISC</a>
+        <a href="/cutoff-calculator.html" class="px-4 py-1.5 rounded-full bg-white border border-gray-200 hover:border-[#007a87] text-xs font-semibold text-gray-700 hover:text-[#007a87] shadow-2xs transition-colors">TNEA Engineering</a>
+        <a href="/cutoff-calculator.html" class="px-4 py-1.5 rounded-full bg-white border border-gray-200 hover:border-[#007a87] text-xs font-semibold text-gray-700 hover:text-[#007a87] shadow-2xs transition-colors">NEET UG</a>
+        <a href="/all-courses.html" class="px-4 py-1.5 rounded-full bg-white border border-gray-200 hover:border-[#007a87] text-xs font-semibold text-gray-700 hover:text-[#007a87] shadow-2xs transition-colors">TN Polytechnic Diploma</a>
+        <a href="/all-courses.html" class="px-4 py-1.5 rounded-full bg-white border border-gray-200 hover:border-[#007a87] text-xs font-semibold text-gray-700 hover:text-[#007a87] shadow-2xs transition-colors">TANCET MBA / MCA</a>
+        <a href="/all-courses.html" class="px-4 py-1.5 rounded-full bg-white border border-gray-200 hover:border-[#007a87] text-xs font-semibold text-gray-700 hover:text-[#007a87] shadow-2xs transition-colors">CUET UG</a>
+        <a href="/all-courses.html" class="px-4 py-1.5 rounded-full bg-white border border-gray-200 hover:border-[#007a87] text-xs font-semibold text-gray-700 hover:text-[#007a87] shadow-2xs transition-colors">CLAT / Law</a>
       </div>
-      <a 
-        href="https://wa.me/916381905987?text=Hello%20Dr.%20Kalam%20Consultancy,%20I%20have%20questions%20regarding%20the%20latest%20counseling%20and%20exam%20news." 
-        target="_blank" 
-        rel="noopener noreferrer" 
-        class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-xs sm:text-sm shadow-sm transition-all shrink-0"
-      >
-        <span>Ask on WhatsApp</span>
-      </a>
     </div>
+  </section>
 
+  <!-- ========================================== -->
+  <!-- TRENDING COLLEGES & UNIVERSITIES           -->
+  <!-- ========================================== -->
+  <section class="w-full bg-white border-b border-gray-200 py-8 sm:py-10 px-4 sm:px-6 lg:px-10">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-lg sm:text-xl font-black text-gray-900 tracking-tight mb-5 text-center sm:text-left">
+        Trending Colleges &amp; Universities
+      </h2>
+      <div class="flex flex-wrap items-center justify-center gap-2.5">
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">Anna University Chennai</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">PSG College of Technology</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">VIT Vellore</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">NIT Trichy</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">SRM University Chennai</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">SSN College of Engineering</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">Kumaraguru (KCT)</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">Sri Krishna Institutions</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">SASTRA University</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">Amrita Vishwa Vidyapeetham</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">CIT Coimbatore</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">Madras Medical College</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">CMC Vellore</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">Loyola College Chennai</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">Saveetha University</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">Sathyabama University</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">Bharathiar University</a>
+        <a href="/colleges.html" class="px-3.5 py-1.5 rounded-full bg-white border border-[#90b4d6] hover:bg-[#007a87] hover:border-[#007a87] hover:text-white text-xs font-medium text-[#1a5a96] transition-colors">PSG IMSR Coimbatore</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- FEATURED ARTICLES (SHIKSHA 2-COL STYLE)    -->
+  <!-- ========================================== -->
+  <section class="w-full bg-gray-50/70 border-b border-gray-200 py-10 sm:py-12 px-4 sm:px-6 lg:px-10">
+    <div class="max-w-7xl 2xl:max-w-[1400px] mx-auto">
+      <h2 class="text-xl sm:text-2xl font-black text-gray-900 tracking-tight mb-6">
+        Featured Articles
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+        
+        <article class="flex items-start justify-between gap-4 pb-5 border-b border-gray-200/80 group">
+          <div class="min-w-0 flex-1">
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[#e11d48] text-white text-[10px] font-black uppercase tracking-wider mb-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> LIVE
+            </span>
+            <h3 class="text-sm sm:text-[15px] font-bold text-gray-900 group-hover:text-[#007a87] leading-snug mb-1">
+              <a href="/cutoff-calculator.html">How to Calculate TNEA Engineering Cutoff 2026 &amp; Choose Best Autonomous Colleges</a>
+            </h3>
+            <p class="text-xs text-gray-600 line-clamp-2 leading-relaxed">
+              Step-by-step formula for Maths, Physics &amp; Chemistry marks out of 200 and expected cutoff ranges for top Tamil Nadu colleges.
+            </p>
+            <p class="text-[11px] text-gray-400 mt-1.5">Dr. Kalam Editorial • Updated 2026</p>
+          </div>
+          <img src="/images/course-be-banner.jpg" alt="TNEA Cutoff Guide" class="w-24 h-16 sm:w-28 sm:h-20 object-cover rounded-md shrink-0 border border-gray-200">
+        </article>
+
+        <article class="flex items-start justify-between gap-4 pb-5 border-b border-gray-200/80 group">
+          <div class="min-w-0 flex-1">
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[#e11d48] text-white text-[10px] font-black uppercase tracking-wider mb-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> LIVE
+            </span>
+            <h3 class="text-sm sm:text-[15px] font-bold text-gray-900 group-hover:text-[#007a87] leading-snug mb-1">
+              <a href="/all-courses.html">Top 150+ UG, PG &amp; Diploma Courses After 12th: Complete Career Scope &amp; Eligibility</a>
+            </h3>
+            <p class="text-xs text-gray-600 line-clamp-2 leading-relaxed">
+              Explore high-growth degrees across Engineering, Medical, Nursing, Allied Health, Arts &amp; Science, Law and Agriculture.
+            </p>
+            <p class="text-[11px] text-gray-400 mt-1.5">Dr. Kalam Career Desk • Updated 2026</p>
+          </div>
+          <img src="/images/course-arts-science-banner.jpg" alt="Courses After 12th" class="w-24 h-16 sm:w-28 sm:h-20 object-cover rounded-md shrink-0 border border-gray-200">
+        </article>
+
+      </div>
+    </div>
   </section>
 
     <!-- Consultation Banner (Tamil & English CTA) -->
@@ -1081,7 +1347,7 @@
 
       if (filtered.length === 0) {
         newsGrid.innerHTML = `
-          <div class="col-span-full py-12 text-center text-gray-500">
+          <div class="col-span-full py-10 text-center text-gray-500">
             <p class="font-bold text-sm">No updates currently in this category.</p>
             <p class="text-xs text-gray-400 mt-1">Check back soon or choose 'All Updates'.</p>
           </div>
@@ -1089,61 +1355,35 @@
         return;
       }
 
-      newsGrid.innerHTML = filtered.map(item => `
-        <article class="bg-white rounded-2xl border border-gray-200/90 shadow-sm hover:shadow-xl hover:border-brand-blue/30 transition-all duration-300 flex flex-col overflow-hidden group">
-          <div class="relative w-full h-48 overflow-hidden bg-slate-100">
+      newsGrid.innerHTML = filtered.slice(0, 6).map(item => `
+        <article class="flex items-start justify-between gap-4 pb-5 border-b border-gray-200/80 group">
+          <div class="min-w-0 flex-1">
+            <div class="flex items-center gap-2 mb-1.5">
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[#e11d48] text-white text-[10px] font-black uppercase tracking-wider">
+                <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> LIVE
+              </span>
+              <span class="text-[10.5px] font-bold text-[#007a87] uppercase">${item.tag || 'UPDATE'}</span>
+            </div>
+            <h3 class="text-sm sm:text-[15px] font-bold text-gray-900 group-hover:text-[#007a87] leading-snug transition-colors line-clamp-2 mb-1">
+              <a href="${item.link}" target="_blank" rel="noopener noreferrer">${item.title}</a>
+            </h3>
+            <p class="text-xs text-gray-600 leading-relaxed line-clamp-2 mb-1.5">
+              ${item.desc || ''}
+            </p>
+            <div class="flex items-center gap-3 text-[11px] text-gray-400">
+              <span>${item.source || 'Education Desk'} • ${item.date || 'Today'}</span>
+              <a href="https://wa.me/916381905987?text=${encodeURIComponent('Hello Dr. Kalam Consultancy, I have a query about: ' + item.title)}" target="_blank" rel="noopener noreferrer" class="font-bold text-[#007a87] hover:underline">Ask Kalam</a>
+            </div>
+          </div>
+          <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="shrink-0">
             <img 
               src="${item.image || '/images/course-be-banner.jpg'}" 
               alt="${item.title.replace(/"/g, '&quot;')}" 
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
+              class="w-24 h-16 sm:w-28 sm:h-20 object-cover rounded-md border border-gray-200 group-hover:opacity-90 transition-opacity" 
               loading="lazy"
               onerror="this.src='/images/course-be-banner.jpg'"
             />
-            <div class="absolute top-3 left-3 flex items-center gap-1.5">
-              <span class="text-[10.5px] font-black uppercase px-2.5 py-1 rounded-full shadow-xs tracking-wide ${item.tagColor || 'bg-blue-100 text-blue-700'}">
-                ${item.tag || 'LATEST UPDATE'}
-              </span>
-            </div>
-            <div class="absolute bottom-2 right-2 bg-black/60 backdrop-blur-xs text-white text-[10px] font-semibold px-2 py-0.5 rounded-md">
-              ${item.source || 'Education News'}
-            </div>
-          </div>
-          
-          <div class="p-5 flex-1 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-2 text-[11px] text-gray-400 font-semibold mb-2">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                <span>${item.date || 'Today'}</span>
-              </div>
-              <h3 class="text-sm sm:text-base font-bold text-gray-900 group-hover:text-brand-blue leading-snug transition-colors line-clamp-2 mb-2">
-                <a href="${item.link}" target="_blank" rel="noopener noreferrer">${item.title}</a>
-              </h3>
-              <p class="text-xs text-gray-600 leading-relaxed line-clamp-3 mb-4">
-                ${item.desc || ''}
-              </p>
-            </div>
-
-            <div class="pt-3 border-t border-gray-100 flex items-center justify-between gap-2">
-              <a 
-                href="${item.link}" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                class="inline-flex items-center gap-1 text-xs font-bold text-brand-blue hover:text-brand-hover hover:underline"
-              >
-                <span>Read Story</span>
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-              </a>
-              <a 
-                href="https://wa.me/916381905987?text=${encodeURIComponent('Hello Dr. Kalam Consultancy, I have a query about: ' + item.title)}" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                class="inline-flex items-center gap-1.5 text-[11px] font-bold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 px-3 py-1.5 rounded-lg transition-colors shrink-0"
-              >
-                <span>Ask Kalam</span>
-                <span>💬</span>
-              </a>
-            </div>
-          </div>
+          </a>
         </article>
       `).join('');
     }
@@ -1223,10 +1463,10 @@
     filterTabs.forEach(tab => {
       tab.addEventListener('click', () => {
         filterTabs.forEach(t => {
-          t.classList.remove('active', 'bg-white', 'text-gray-900', 'shadow-xs');
+          t.classList.remove('active', 'bg-[#007a87]', 'text-white');
           t.classList.add('text-gray-600');
         });
-        tab.classList.add('active', 'bg-white', 'text-gray-900', 'shadow-xs');
+        tab.classList.add('active', 'bg-[#007a87]', 'text-white');
         tab.classList.remove('text-gray-600');
         activeFilter = tab.dataset.filter || 'all';
         renderNews(currentNewsList);
@@ -1235,9 +1475,86 @@
 
     refreshBtn?.addEventListener('click', fetchLiveNews);
 
+    // View All Updates button -> reset filter & fetch fresh
+    document.getElementById('view-all-updates-btn')?.addEventListener('click', () => {
+      activeFilter = 'all';
+      filterTabs.forEach(t => {
+        t.classList.remove('active', 'bg-[#007a87]', 'text-white');
+        t.classList.add('text-gray-600');
+      });
+      const allTab = document.querySelector('#news-filter-tabs .news-tab-btn[data-filter="all"]');
+      allTab?.classList.add('active', 'bg-[#007a87]', 'text-white');
+      allTab?.classList.remove('text-gray-600');
+      fetchLiveNews();
+    });
+
     // Initial render & fetch
     renderNews(currentNewsList);
     fetchLiveNews();
+  })();
+
+  // Short Videos Playlist Switcher
+  (() => {
+    const videos = [
+      {
+        title: "Top Things to Know Before Choosing Engineering Colleges in 2026",
+        meta: "Dr. Kalam Guidance • 12.4K Views • TNEA 2026",
+        poster: "/images/course-be-banner.jpg",
+        badge: "Dr. Kalam Admission Guide 2026",
+        waText: "Hello Dr. Kalam Consultancy, I want Engineering (TNEA 2026) counseling guidance."
+      },
+      {
+        title: "NEET UG Cutoff & MBBS / BDS Seat Allotment Explained",
+        meta: "Dr. Kalam Medical Desk • 18.2K Views • Medical 2026",
+        poster: "/images/course-medical-banner.jpg",
+        badge: "NEET & Medical Counseling 2026",
+        waText: "Hello Dr. Kalam Consultancy, I want NEET UG MBBS/BDS admission guidance."
+      },
+      {
+        title: "Why Students Are Choosing B.Sc Nursing & Allied Health Sciences",
+        meta: "Dr. Kalam Healthcare • 9.8K Views • Healthcare",
+        poster: "/images/course-nursing-banner.jpg",
+        badge: "Nursing & Allied Health Scope",
+        waText: "Hello Dr. Kalam Consultancy, I want B.Sc Nursing & Allied Health admission details."
+      },
+      {
+        title: "Direct Merit Admission in Top Autonomous Arts & Science Colleges",
+        meta: "Dr. Kalam UG Desk • 7.5K Views • UG Degrees",
+        poster: "/images/course-arts-science-banner.jpg",
+        badge: "Arts & Science Admissions 2026",
+        waText: "Hello Dr. Kalam Consultancy, I want Arts & Science college admission guidance."
+      }
+    ];
+
+    const items = document.querySelectorAll('.video-playlist-item');
+    const poster = document.getElementById('main-video-poster');
+    const overlayTitle = document.getElementById('main-video-overlay-title');
+    const titleEl = document.getElementById('main-video-title');
+    const metaEl = document.getElementById('main-video-meta');
+    const badgeEl = document.getElementById('main-video-badge');
+    const playLink = document.getElementById('main-video-play-link');
+
+    items.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.dataset.videoIdx || 0);
+        const v = videos[idx];
+        if (!v) return;
+
+        items.forEach(i => {
+          i.classList.remove('active', 'bg-[#e6f4f1]');
+          i.classList.add('hover:bg-gray-50');
+        });
+        btn.classList.add('active', 'bg-[#e6f4f1]');
+        btn.classList.remove('hover:bg-gray-50');
+
+        if (poster) poster.src = v.poster;
+        if (overlayTitle) overlayTitle.textContent = v.title;
+        if (titleEl) titleEl.textContent = v.title;
+        if (metaEl) metaEl.textContent = v.meta;
+        if (badgeEl) badgeEl.textContent = v.badge;
+        if (playLink) playLink.href = `https://wa.me/916381905987?text=${encodeURIComponent(v.waText)}`;
+      });
+    });
   })();
 
   (() => {
